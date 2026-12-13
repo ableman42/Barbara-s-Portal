@@ -1,79 +1,79 @@
 {
-  "date_display": "Thursday, September 17",
+  "date_display": "Sunday, December 13",
   "quote": {
-    "text": "In every walk with nature, one receives far more than he seeks.",
-    "author": "John Muir"
+    "text": "In the midst of winter, I found there was, within me, an invincible summer.",
+    "author": "Albert Camus"
   },
   "fun_fact": {
-    "text": "The Hungarian word 'Ildikó' (Barbara's Hungarian name!) comes from the ancient Huns and means 'warrior woman' or 'fighter.' Saint Ildikó was a princess who married Attila the Hun in the 5th century, making it a name with over 1,500 years of history!",
+    "text": "In Hungary, December 13th is Luca Day (Luca napja). Families traditionally plant wheat seeds in a small dish on this day. If the green sprouts are tall by Christmas Eve, it is said to bring a good year ahead.",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Nature",
-    "title": "How Trees Talk to Each Other",
-    "teaser": "Scientists have discovered that trees communicate through an underground network of fungi, sharing nutrients and warning each other of danger. It's like a 'wood wide web' right beneath our feet!",
-    "url": "https://www.smithsonianmag.com/science-nature/the-whispering-trees-180968084/"
+    "meta": "5 min · Ocean life",
+    "title": "Humpback Whale Facts",
+    "teaser": "Learn about the gentle giants that sing, leap, and travel thousands of miles along the Pacific coast. They are sometimes spotted in the waters near your own Olympic Peninsula.",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/humpback-whale"
   },
   "medium_read": {
-    "meta": "15 min · Wildlife",
-    "title": "The Secret Lives of Orcas in the Pacific Northwest",
-    "teaser": "The orcas swimming through the Strait of Juan de Fuca have complex family bonds and unique dialects that identify their pods. Learn about the resident and transient orcas that call your waters home.",
-    "url": "https://www.npca.org/articles/2535-the-orcas-of-the-pacific-northwest"
+    "meta": "15 min · Hungarian travel",
+    "title": "Budapest: The Pearl of the Danube",
+    "teaser": "Take a stroll through the history of Hungary's beautiful capital, with its grand bridges, thermal baths, and castle hill. A lovely way to visit the homeland from your armchair.",
+    "url": "https://www.britannica.com/place/Budapest"
   },
   "long_read": {
-    "meta": "35 min · Travel & History",
-    "title": "The Gardens of Budapest: A Journey Through Hungarian Horticulture",
-    "teaser": "From the historic botanical gardens to the modern parks along the Danube, Budapest's green spaces tell the story of Hungarian culture and resilience. Discover the beauty and history of gardens in your homeland.",
-    "url": "https://www.nationalgeographic.com/travel/article/budapest-hungary-thermal-baths-gardens-culture"
+    "meta": "35 min · Nature",
+    "title": "Visiting the Hoh Rain Forest",
+    "teaser": "Wander through mossy giants and ferny green hallways in one of the quietest places in America. It is right in your own backyard on the Olympic Peninsula.",
+    "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm"
   },
   "port_angeles": {
-    "icon": "🦌",
-    "title": "Deer Rutting Season Begins",
-    "description": "September marks the beginning of rutting season for the black-tailed deer around Port Angeles and the Olympic Peninsula. You might spot bucks with their antlers in full velvet, preparing for the autumn mating season. Early morning and dusk are the best times to watch for them near the edges of meadows.",
-    "link_text": "Learn about Olympic deer",
-    "link_url": "https://www.nps.gov/olym/learn/nature/black-tailed-deer.htm"
+    "icon": "🎨",
+    "title": "Webster's Woods Art Park",
+    "description": "Next to the Port Angeles Fine Arts Center sits a peaceful woodland dotted with playful outdoor sculptures. It makes a lovely place for a gentle walk among the trees, with views of the Strait of Juan de Fuca nearby.",
+    "link_text": "Visit the Fine Arts Center",
+    "link_url": "https://www.pafac.org"
   },
   "puzzle_1": {
-    "question": "A hummingbird's heart beats approximately ___ times per minute when active.",
-    "answer": 1200,
+    "question": "Luca wheat is planted on December 13th. From then until Christmas Eve on December 24th, it has ___ days to grow.",
+    "answer": 11,
     "answer_is_number": true,
-    "close_range": 200,
-    "correct_response": "That's right, Barbara! Amazingly fast — like a tiny helicopter engine!",
-    "close_response": "You're very close! The answer is around 1,200 beats per minute — incredibly fast!",
-    "wrong_response": "These tiny birds are remarkable! A hummingbird's heart beats about 1,200 times per minute when flying — that's 20 beats every second!",
-    "learn_more_text": "Hummingbirds have the highest metabolism of all animals, which is why they need to eat almost constantly and visit hundreds of flowers each day to fuel their tiny bodies.",
-    "learn_more_url": "https://www.audubon.org/news/10-fun-facts-about-hummingbirds",
-    "learn_more_label": "Audubon Society"
+    "close_range": 1,
+    "correct_response": "Wonderful, Barbara! Eleven days it is. Just enough time for little green sprouts to appear.",
+    "close_response": "So close, Barbara! It is 11 days from December 13th to December 24th. Well done!",
+    "wrong_response": "That's okay, Barbara! The answer is 11 days. From the 13th to the 24th, the little wheat sprouts have 11 days to grow.",
+    "learn_more_text": "St. Lucy's Day has been celebrated across Europe for centuries as a festival of light in the darkest days of winter. In Hungary, it is known for the Luca wheat tradition.",
+    "learn_more_url": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day",
+    "learn_more_label": "Read more — Wikipedia"
   },
   "puzzle_2": {
-    "question": "Which Hungarian word means 'butterfly'?",
+    "question": "Which Hungarian word means 'thank you'?",
     "options": [
-      "Madár",
-      "Pillangó",
-      "Virág",
-      "Méhecske"
+      "Szia",
+      "Kérem",
+      "Köszönöm",
+      "Igen"
     ],
-    "correct_index": 1,
-    "correct_response": "Wonderful, Ildikó! Pillangó is such a beautiful word for such a beautiful creature!",
-    "wrong_response": "The answer is 'pillangó'! Such a lovely word. (Madár means bird, virág means flower, and méhecske means little bee.)",
-    "learn_more_text": "The Hungarian word 'pillangó' comes from an older form meaning 'fluttering one.' Hungary is home to over 200 species of butterflies, including the beautiful Scarce Swallowtail.",
-    "learn_more_url": "https://www.hungarytoday.hu/hungarian-butterflies-biodiversity-nature/",
-    "learn_more_label": "Hungary Today"
+    "correct_index": 2,
+    "correct_response": "Köszönöm indeed, Barbara! You know your Hungarian well. Nagyon jó!",
+    "wrong_response": "Good try, Barbara! The answer is 'Köszönöm', which means 'thank you'. 'Szia' is hello, 'Kérem' is please, and 'Igen' is yes.",
+    "learn_more_text": "Hungarian is one of the few major European languages not related to its neighbors. It belongs to the Uralic family, along with Finnish and Estonian.",
+    "learn_more_url": "https://en.wikipedia.org/wiki/Hungarian_language",
+    "learn_more_label": "Read more — Wikipedia"
   },
   "puzzle_3": {
-    "question": "What is the Olympic National Park's most famous temperate rainforest valley?",
+    "question": "Which black-and-white whale, the largest member of the dolphin family, is sometimes seen in the Strait of Juan de Fuca?",
     "options": [
-      "Hurricane Ridge",
-      "Hoh Rain Forest",
-      "Sol Duc Valley",
-      "Elwha Valley"
+      "Beluga",
+      "Narwhal",
+      "Blue whale",
+      "Orca"
     ],
-    "correct_index": 1,
-    "correct_response": "Yes! The Hoh Rain Forest is absolutely magical, with its moss-draped trees and lush green beauty. It receives over 12 feet of rain each year!",
-    "wrong_response": "It's the Hoh Rain Forest! This enchanted valley gets over 140 inches of rain yearly, creating one of the most lush temperate rainforests in the world, right in your backyard.",
-    "learn_more_text": "The Hoh Rain Forest is home to some of the largest Sitka spruce, western red cedar, and Douglas fir trees in the world. The Hall of Mosses trail is one of the most stunning short walks in all of Olympic National Park.",
-    "learn_more_url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm",
-    "learn_more_label": "Olympic National Park Service"
+    "correct_index": 3,
+    "correct_response": "That's right, Barbara! The orca. Even though they are called killer whales, they are really the biggest dolphins, and they travel in close, loving family groups called pods.",
+    "wrong_response": "Nice try, Barbara! The answer is the orca. Orcas are the largest dolphins, and they live in close family pods in the waters of the Pacific Northwest.",
+    "learn_more_text": "Orcas live in tight family groups led by older females, and some pods have lived near the Pacific Northwest for generations.",
+    "learn_more_url": "https://www.fisheries.noaa.gov/species/killer-whale",
+    "learn_more_label": "Learn more — NOAA Fisheries"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-09-17T11:52:07.892410-07:00",
-  "date": "2026-09-17",
-  "is_laundry_day": false
+  "generated_at": "2026-12-13T16:14:37.721876-07:00",
+  "date": "2026-12-13",
+  "is_laundry_day": true
 }
