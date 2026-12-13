@@ -144,11 +144,13 @@ client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
 message = client.messages.create(
     model="claude-sonnet-5-5",
-    max_tokens=4096,
+    max_tokens=16000,
     messages=[{"role": "user", "content": PROMPT}]
 )
 
-raw = message.content[0].text.strip()
+# Newer models may return a "thinking" block before the answer,
+# so grab the first text block instead of assuming it's first.
+raw = next(b.text for b in message.content if b.type == "text").strip()
 
 if raw.startswith("```"):
     raw = raw.split("\n", 1)[1]
