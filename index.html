@@ -97,9 +97,9 @@ if (document.readyState === 'loading') {
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Nunito:wght@400;500;600&display=swap');
 * { box-sizing: border-box; margin: 0; padding: 0; }
-.page { display: none; font-family: 'Nunito', sans-serif; color: #3D2B1F; background: #FEF9F2; min-height: 100vh; }
+.page { display: none; font-family: 'Nunito', sans-serif; color: #3D2B1F; background: #FBF9F3; min-height: 100vh; }
 .page.active { display: block; }
-.portal-header { background: #E8724A; padding: 24px 40px 22px; display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 24px; }
+.portal-header { background: #1E5A43; border-bottom: 5px solid #C9A23A; padding: 24px 40px 22px; display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 24px; }
 .portal-header h1 { font-family: 'Lora', serif; font-size: 28px; font-weight: 400; color: #fff; margin: 0 0 10px; }
 .header-quote { font-family: 'Lora', serif; font-size: 15px; font-style: italic; color: rgba(255,255,255,0.88); margin: 0 0 3px; line-height: 1.5; }
 .header-quote-attr { font-size: 12px; color: rgba(255,255,255,0.62); margin: 0; }
@@ -113,52 +113,52 @@ if (document.readyState === 'loading') {
 .grad-banner-link { display: inline-flex; align-items: center; gap: 6px; background: #1F7A57; color: #fff; border: none; border-radius: 10px; padding: 9px 18px; font-size: 14px; font-family: 'Nunito', sans-serif; font-weight: 700; text-decoration: none; margin-left: auto; }
 .grad-banner-link:hover { background: #186244; }
 .portal-body { padding: 28px 32px 110px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.card { background: #fff; border-radius: 18px; border: 1.5px solid #F2E8D8; padding: 22px 24px; }
+.card { background: #fff; border-radius: 18px; border: 1.5px solid #E6DFCB; padding: 22px 24px; }
 .card.full { grid-column: 1 / -1; }
-.section-label { font-size: 16px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #B88B6A; margin: 0 0 16px; }
-.read-item { background: #FEF4EC; border-radius: 12px; padding: 15px 17px; margin-bottom: 10px; }
+.section-label { font-size: 16px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #4F7461; margin: 0 0 16px; }
+.read-item { background: #F6F2E6; border-radius: 12px; padding: 15px 17px; margin-bottom: 10px; }
 .read-item:last-child { margin-bottom: 0; }
-.read-meta { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C8895A; margin: 0 0 5px; }
+.read-meta { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8C6A14; margin: 0 0 5px; }
 .read-title { font-family: 'Lora', serif; font-size: 18px; font-weight: 500; color: #3D2B1F; margin: 0 0 6px; line-height: 1.4; }
-.read-title-link { text-decoration: underline; text-decoration-color: #E8724A; text-underline-offset: 3px; color: inherit; display: block; }
-.read-title-link:hover .read-title { color: #C8501A; }
+.read-title-link { text-decoration: underline; text-decoration-color: #B5323A; text-underline-offset: 3px; color: inherit; display: block; }
+.read-title-link:hover .read-title { color: #93262D; }
 .read-teaser { font-size: 13px; color: #7A5C44; line-height: 1.6; margin: 0 0 12px; }
 .read-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.read-btn { background: #E8724A; color: #fff; border: none; border-radius: 9px; padding: 7px 15px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
-.read-btn:hover { background: #D4613B; }
-.save-btn { background: #fff; color: #B88B6A; border: 1.5px solid #E2D5C5; border-radius: 9px; padding: 7px 14px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 5px; transition: border-color 0.15s; }
-.save-btn:hover { border-color: #E8724A; color: #C8501A; }
+.read-btn { background: #B5323A; color: #fff; border: none; border-radius: 9px; padding: 7px 15px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
+.read-btn:hover { background: #93262D; }
+.save-btn { background: #fff; color: #4F7461; border: 1.5px solid #E2D5C5; border-radius: 9px; padding: 7px 14px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 5px; transition: border-color 0.15s; }
+.save-btn:hover { border-color: #B5323A; color: #93262D; }
 .save-btn.saved { border-color: #5DAA7A; color: #2A7250; background: #EDFAF2; cursor: default; }
 .fun-fact-text { font-size: 15px; color: #5C4030; line-height: 1.7; margin: 0; }
-.fun-fact-tag { display: inline-block; margin-top: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C8895A; background: #FEF4EC; border-radius: 20px; padding: 4px 12px; }
+.fun-fact-tag { display: inline-block; margin-top: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8C6A14; background: #F6F2E6; border-radius: 20px; padding: 4px 12px; }
 .puzzle-q { font-family: 'Lora', serif; font-size: 16px; color: #3D2B1F; margin: 0 0 14px; line-height: 1.5; }
-.puzzle-divider { border: none; border-top: 1.5px solid #F2E8D8; margin: 20px 0; }
+.puzzle-divider { border: none; border-top: 1.5px solid #E6DFCB; margin: 20px 0; }
 .fitb-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.fitb-input { font-family: 'Nunito', sans-serif; font-size: 17px; border: 2px solid #D4BFA8; border-radius: 10px; padding: 7px 12px; width: 100px; color: #3D2B1F; background: #FEF4EC; outline: none; text-align: center; }
-.fitb-input:focus { border-color: #E8724A; }
-.puzzle-submit { background: #E8724A; color: #fff; border: none; border-radius: 10px; padding: 8px 18px; font-size: 14px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
-.puzzle-submit:hover { background: #D4613B; }
+.fitb-input { font-family: 'Nunito', sans-serif; font-size: 17px; border: 2px solid #D4BFA8; border-radius: 10px; padding: 7px 12px; width: 100px; color: #3D2B1F; background: #F6F2E6; outline: none; text-align: center; }
+.fitb-input:focus { border-color: #B5323A; }
+.puzzle-submit { background: #B5323A; color: #fff; border: none; border-radius: 10px; padding: 8px 18px; font-size: 14px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
+.puzzle-submit:hover { background: #93262D; }
 .fitb-feedback { font-size: 13px; margin: 10px 0 0; line-height: 1.5; min-height: 18px; }
 .fb-correct { color: #2A7250; font-weight: 600; }
-.fb-close { color: #B88B6A; }
+.fb-close { color: #4F7461; }
 .fb-wrong { color: #7A5C44; }
 .mc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.mc-btn { background: #FEF4EC; border: 1.5px solid #D4BFA8; border-radius: 11px; padding: 11px 14px; font-size: 14px; font-family: 'Nunito', sans-serif; color: #3D2B1F; cursor: pointer; text-align: center; font-weight: 500; transition: border-color 0.15s; }
-.mc-btn:hover { border-color: #E8724A; background: #FEF0E6; }
+.mc-btn { background: #F6F2E6; border: 1.5px solid #D4BFA8; border-radius: 11px; padding: 11px 14px; font-size: 14px; font-family: 'Nunito', sans-serif; color: #3D2B1F; cursor: pointer; text-align: center; font-weight: 500; transition: border-color 0.15s; }
+.mc-btn:hover { border-color: #B5323A; background: #F9EBEA; }
 .mc-btn.correct { border-color: #5DAA7A; background: #EDFAF2; color: #2A7250; font-weight: 600; }
-.mc-btn.wrong { border-color: #D85A30; background: #FEF0EC; color: #99390F; }
+.mc-btn.wrong { border-color: #93262D; background: #F9EBEA; color: #7A1E24; }
 .mc-btn.revealed { border-color: #5DAA7A; background: #EDFAF2; color: #2A7250; }
 .trivia-choices { display: flex; flex-direction: column; gap: 7px; }
-.trivia-btn { background: #FEF4EC; border: 1.5px solid #D4BFA8; border-radius: 11px; padding: 10px 14px; font-size: 14px; font-family: 'Nunito', sans-serif; color: #3D2B1F; cursor: pointer; text-align: left; transition: border-color 0.15s; }
-.trivia-btn:hover { border-color: #E8724A; background: #FEF0E6; }
+.trivia-btn { background: #F6F2E6; border: 1.5px solid #D4BFA8; border-radius: 11px; padding: 10px 14px; font-size: 14px; font-family: 'Nunito', sans-serif; color: #3D2B1F; cursor: pointer; text-align: left; transition: border-color 0.15s; }
+.trivia-btn:hover { border-color: #B5323A; background: #F9EBEA; }
 .trivia-btn.correct { border-color: #5DAA7A; background: #EDFAF2; color: #2A7250; font-weight: 600; }
-.trivia-btn.wrong { border-color: #D85A30; background: #FEF0EC; color: #99390F; }
+.trivia-btn.wrong { border-color: #93262D; background: #F9EBEA; color: #7A1E24; }
 .trivia-btn.revealed { border-color: #5DAA7A; background: #EDFAF2; color: #2A7250; }
-.result-box { display: none; margin: 12px 0 0; background: #FEF4EC; border-radius: 11px; padding: 12px 15px; }
+.result-box { display: none; margin: 12px 0 0; background: #F6F2E6; border-radius: 11px; padding: 12px 15px; }
 .result-box.visible { display: block; }
 .result-note { font-size: 13px; color: #5C4030; line-height: 1.6; margin: 0 0 9px; }
-.result-link { display: inline-flex; align-items: center; gap: 5px; background: #fff; border: 1.5px solid #E2CDB8; border-radius: 9px; padding: 7px 12px; font-size: 12px; font-weight: 600; color: #C8501A; text-decoration: none; }
-.result-link:hover { border-color: #E8724A; background: #FEF0E6; }
+.result-link { display: inline-flex; align-items: center; gap: 5px; background: #fff; border: 1.5px solid #DCCFB4; border-radius: 9px; padding: 7px 12px; font-size: 12px; font-weight: 600; color: #93262D; text-decoration: none; }
+.result-link:hover { border-color: #B5323A; background: #F9EBEA; }
 .memory-strip { display: flex; gap: 12px; }
 .memory-item { flex: 1; }
 .memory-photo { aspect-ratio: 4/3; border-radius: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
@@ -174,27 +174,27 @@ if (document.readyState === 'loading') {
 .pa-link:hover { text-decoration: underline; }
 .pv-day-group { margin-bottom: 18px; }
 .pv-day-group:last-child { margin-bottom: 0; }
-.pv-day-label { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A6FA5; margin: 0 0 8px; padding-bottom: 5px; border-bottom: 1.5px solid #E8EEF8; }
-.pv-event { display: flex; align-items: flex-start; gap: 12px; padding: 9px 12px; background: #F0F4FA; border-radius: 10px; margin-bottom: 6px; }
+.pv-day-label { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #1E5A43; margin: 0 0 8px; padding-bottom: 5px; border-bottom: 1.5px solid #E3EEE6; }
+.pv-event { display: flex; align-items: flex-start; gap: 12px; padding: 9px 12px; background: #EEF5F0; border-radius: 10px; margin-bottom: 6px; }
 .pv-event:last-child { margin-bottom: 0; }
 .pv-event-icon { font-size: 18px; flex-shrink: 0; }
-.pv-event-time { font-size: 12px; font-weight: 600; color: #4A6FA5; white-space: nowrap; flex-shrink: 0; margin-top: 2px; }
+.pv-event-time { font-size: 12px; font-weight: 600; color: #1E5A43; white-space: nowrap; flex-shrink: 0; margin-top: 2px; }
 .pv-event-name { font-size: 14px; color: #3D2B1F; line-height: 1.4; }
 .pv-event-tag { display: inline-block; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 6px; padding: 2px 7px; margin-left: 6px; vertical-align: middle; }
 .tag-outing { background: #E8F4EC; color: #2A7250; }
 .tag-music  { background: #F0EBF8; color: #6A3FA5; }
-.tag-event  { background: #E8EEF8; color: #2A4A8C; }
-.pv-footer { margin-top: 16px; padding-top: 14px; border-top: 1.5px solid #F2E8D8; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.tag-event  { background: #E3EEE6; color: #1E5A43; }
+.pv-footer { margin-top: 16px; padding-top: 14px; border-top: 1.5px solid #E6DFCB; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 .pv-note { font-size: 12px; color: #8C6A50; font-style: italic; }
-.pv-full-btn { display: inline-flex; align-items: center; gap: 5px; background: #4A6FA5; color: #fff; border: none; border-radius: 10px; padding: 8px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
+.pv-full-btn { display: inline-flex; align-items: center; gap: 5px; background: #1E5A43; color: #fff; border: none; border-radius: 10px; padding: 8px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
 .pv-full-btn:hover { background: #3A5A8C; }
 .menu-sub { font-size:13px; color:#8C6A50; margin:0 0 16px; font-style:italic; }
 .menu-list { display:flex; flex-direction:column; gap:12px; }
-.menu-item { background:#FEF4EC; border-radius:12px; padding:14px 17px; }
+.menu-item { background:#F6F2E6; border-radius:12px; padding:14px 17px; }
 .menu-name { font-family:'Lora',serif; font-size:16px; font-weight:500; color:#3D2B1F; margin:0 0 5px; display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
 .menu-badge { font-size:13px; }
 .menu-desc { font-size:13px; color:#7A5C44; line-height:1.6; margin:0; }
-.menu-legend { font-size:12px; color:#B88B6A; margin:14px 0 0; font-style:italic; }
+.menu-legend { font-size:12px; color:#4F7461; margin:14px 0 0; font-style:italic; }
 .tracker-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .tracker-label { font-size: 13px; font-weight: 600; color: #7A5C44; margin: 0 0 10px; }
 .water-btns { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
@@ -205,70 +205,70 @@ if (document.readyState === 'loading') {
 .water-reset { background: none; border: none; font-size: 11px; color: #B8A088; cursor: pointer; text-decoration: underline; font-family: 'Nunito', sans-serif; margin-top: 6px; display: block; }
 .meal-checks { display: flex; flex-direction: column; gap: 10px; }
 .meal-check-btn { display: flex; align-items: center; gap: 10px; background: #F5F5F0; border: 1.5px solid #E2D8C8; border-radius: 12px; padding: 11px 16px; font-size: 14px; font-family: 'Nunito', sans-serif; font-weight: 600; color: #5C4030; cursor: pointer; transition: all 0.15s; text-align: left; }
-.meal-check-btn:hover { border-color: #C8895A; background: #FEF4EC; }
+.meal-check-btn:hover { border-color: #8C6A14; background: #F6F2E6; }
 .meal-check-btn.checked { border-color: #5DAA7A; background: #EDFAF2; color: #2A7250; }
 .meal-check-btn .check-icon { font-size: 18px; flex-shrink: 0; }
-.game-item { background: #FEF4EC; border-radius: 12px; padding: 16px 18px; display: flex; align-items: center; gap: 16px; }
+.game-item { background: #F6F2E6; border-radius: 12px; padding: 16px 18px; display: flex; align-items: center; gap: 16px; }
 .game-icon { font-size: 32px; flex-shrink: 0; }
 .game-title { font-family: 'Lora', serif; font-size: 15px; color: #3D2B1F; margin: 0 0 4px; }
 .game-desc { font-size: 13px; color: #8C6A50; margin: 0 0 10px; line-height: 1.5; }
-.game-btn { background: #E8724A; color: #fff; border: none; border-radius: 9px; padding: 8px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
-.game-btn:hover { background: #D4613B; }
-.mood-footer { grid-column: 1 / -1; background: #FEF4EC; border-radius: 14px; border: 1.5px solid #F2E8D8; padding: 16px 24px; }
+.game-btn { background: #B5323A; color: #fff; border: none; border-radius: 9px; padding: 8px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
+.game-btn:hover { background: #93262D; }
+.mood-footer { grid-column: 1 / -1; background: #F6F2E6; border-radius: 14px; border: 1.5px solid #E6DFCB; padding: 16px 24px; }
 .mood-top { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-.mood-footer-label { font-size: 12px; color: #B88B6A; white-space: nowrap; flex-shrink: 0; }
+.mood-footer-label { font-size: 12px; color: #4F7461; white-space: nowrap; flex-shrink: 0; }
 .mood-row-small { display: flex; gap: 8px; flex-wrap: wrap; }
 .mood-btn-small { display: flex; align-items: center; gap: 5px; background: #fff; border: 1.5px solid #E2D5C5; border-radius: 20px; padding: 5px 13px; cursor: pointer; font-size: 13px; color: #7A5C44; font-family: 'Nunito', sans-serif; transition: border-color 0.15s; }
-.mood-btn-small:hover { border-color: #E8724A; }
-.mood-btn-small.selected { border-color: #E8724A; background: #FDE8D8; color: #C8501A; }
+.mood-btn-small:hover { border-color: #B5323A; }
+.mood-btn-small.selected { border-color: #B5323A; background: #F7E3E3; color: #93262D; }
 .mood-btn-small .emoji { font-size: 15px; }
-.mood-confirm-btn { background: #E8724A; color: #fff; border: none; border-radius: 20px; padding: 5px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; margin-left: auto; }
-.mood-confirm-btn:hover { background: #D4613B; }
+.mood-confirm-btn { background: #B5323A; color: #fff; border: none; border-radius: 20px; padding: 5px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; margin-left: auto; }
+.mood-confirm-btn:hover { background: #93262D; }
 .mood-confirm-btn:disabled { background: #D4BFA8; cursor: default; }
 .mood-status { font-size: 12px; color: #2A7250; margin: 10px 0 0; display: none; font-weight: 600; }
 .mood-status.visible { display: block; }
-.mood-history { margin-top: 14px; border-top: 1px solid #F2E8D8; padding-top: 12px; display: none; }
+.mood-history { margin-top: 14px; border-top: 1px solid #E6DFCB; padding-top: 12px; display: none; }
 .mood-history.visible { display: block; }
-.mood-history-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #B88B6A; margin: 0 0 8px; }
+.mood-history-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F7461; margin: 0 0 8px; }
 .mood-history-row { display: flex; gap: 8px; flex-wrap: wrap; }
 .mood-pip { font-size: 12px; color: #8C6A50; background: #fff; border: 1px solid #E2D5C5; border-radius: 10px; padding: 3px 10px; }
 .modal-overlay { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.45); z-index: 200; align-items: flex-start; justify-content: center; padding: 32px 16px; overflow-y: auto; }
 .modal-overlay.open { display: flex; }
 .modal { background: #fff; border-radius: 20px; width: 100%; max-width: 680px; overflow: hidden; }
-.modal-header { background: #4A6FA5; padding: 22px 28px; display: flex; align-items: center; justify-content: space-between; }
+.modal-header { background: #1E5A43; padding: 22px 28px; display: flex; align-items: center; justify-content: space-between; }
 .modal-header h2 { font-family: 'Lora', serif; font-size: 20px; font-weight: 400; color: #fff; margin: 0; }
 .modal-close { background: rgba(255,255,255,0.2); border: none; color: #fff; font-size: 22px; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
 .modal-close:hover { background: rgba(255,255,255,0.35); }
 .modal-body { padding: 24px 28px; max-height: 70vh; overflow-y: auto; }
 .modal-tabs { display: flex; gap: 8px; margin-bottom: 20px; }
-.modal-tab { background: #F0F4FA; border: 1.5px solid #D8E2F0; border-radius: 20px; padding: 6px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; color: #4A6FA5; cursor: pointer; }
-.modal-tab.active { background: #4A6FA5; color: #fff; border-color: #4A6FA5; }
+.modal-tab { background: #EEF5F0; border: 1.5px solid #CBDDD1; border-radius: 20px; padding: 6px 16px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; color: #1E5A43; cursor: pointer; }
+.modal-tab.active { background: #1E5A43; color: #fff; border-color: #1E5A43; }
 .modal-section { display: none; }
 .modal-section.active { display: block; }
 .modal-day { margin-bottom: 20px; }
-.modal-day-label { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A6FA5; margin: 0 0 8px; padding-bottom: 5px; border-bottom: 1.5px solid #E8EEF8; }
+.modal-day-label { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #1E5A43; margin: 0 0 8px; padding-bottom: 5px; border-bottom: 1.5px solid #E3EEE6; }
 .modal-event { display: flex; gap: 12px; padding: 8px 0; border-bottom: 1px solid #F5F5F5; }
 .modal-event:last-child { border-bottom: none; }
-.modal-event-time { font-size: 13px; font-weight: 600; color: #4A6FA5; width: 90px; flex-shrink: 0; }
+.modal-event-time { font-size: 13px; font-weight: 600; color: #1E5A43; width: 90px; flex-shrink: 0; }
 .modal-event-name { font-size: 14px; color: #3D2B1F; line-height: 1.4; }
-.faves-header { background: #E8724A; padding: 28px 40px; }
+.faves-header { background: #1E5A43; border-bottom: 5px solid #C9A23A; padding: 28px 40px; }
 .faves-header h1 { font-family: 'Lora', serif; font-size: 28px; font-weight: 400; color: #fff; margin: 0 0 20px; }
-.home-btn { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #E8724A; border: none; border-radius: 14px; padding: 14px 28px; font-size: 17px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
-.home-btn:hover { background: #FEF0E6; }
+.home-btn { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: #B5323A; border: none; border-radius: 14px; padding: 14px 28px; font-size: 17px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
+.home-btn:hover { background: #F9EBEA; }
 .faves-body { padding: 32px 40px 110px; }
 .faves-empty { font-family: 'Lora', serif; font-size: 17px; font-style: italic; color: #C8A882; margin: 0 0 32px; }
-.fave-item { background: #fff; border-radius: 16px; border: 1.5px solid #F2E8D8; padding: 18px 22px; margin-bottom: 14px; display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
-.fave-meta { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C8895A; margin: 0 0 5px; }
+.fave-item { background: #fff; border-radius: 16px; border: 1.5px solid #E6DFCB; padding: 18px 22px; margin-bottom: 14px; display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.fave-meta { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8C6A14; margin: 0 0 5px; }
 .fave-title { font-family: 'Lora', serif; font-size: 16px; color: #3D2B1F; margin: 0 0 5px; line-height: 1.4; }
-.fave-date { font-size: 12px; color: #B88B6A; margin: 0; }
+.fave-date { font-size: 12px; color: #4F7461; margin: 0; }
 .fave-actions { display: flex; flex-direction: column; gap: 8px; align-items: flex-end; flex-shrink: 0; }
-.fave-read-btn { background: #E8724A; color: #fff; border: none; border-radius: 10px; padding: 9px 18px; font-size: 14px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
-.fave-read-btn:hover { background: #D4613B; }
-.fave-remove-btn { background: #fff; color: #B88B6A; border: 1.5px solid #E2D5C5; border-radius: 10px; padding: 7px 14px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
-.fave-remove-btn:hover { border-color: #D85A30; color: #D85A30; }
+.fave-read-btn { background: #B5323A; color: #fff; border: none; border-radius: 10px; padding: 9px 18px; font-size: 14px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
+.fave-read-btn:hover { background: #93262D; }
+.fave-remove-btn { background: #fff; color: #4F7461; border: 1.5px solid #E2D5C5; border-radius: 10px; padding: 7px 14px; font-size: 13px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
+.fave-remove-btn:hover { border-color: #93262D; color: #93262D; }
 .home-btn-bottom { display: flex; justify-content: center; margin-top: 32px; }
-.home-btn-lg { display: inline-flex; align-items: center; gap: 10px; background: #E8724A; color: #fff; border: none; border-radius: 16px; padding: 18px 40px; font-size: 20px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
-.home-btn-lg:hover { background: #D4613B; }
+.home-btn-lg { display: inline-flex; align-items: center; gap: 10px; background: #B5323A; color: #fff; border: none; border-radius: 16px; padding: 18px 40px; font-size: 20px; font-family: 'Nunito', sans-serif; font-weight: 600; cursor: pointer; }
+.home-btn-lg:hover { background: #93262D; }
 
 /* ── FLOATING CALL ME BUTTON ── */
 .call-me-fab {
@@ -276,7 +276,7 @@ if (document.readyState === 'loading') {
   bottom: 28px;
   right: 28px;
   z-index: 999;
-  background: #E8724A;
+  background: #B5323A;
   color: #fff;
   border: none;
   border-radius: 50px;
@@ -285,7 +285,7 @@ if (document.readyState === 'loading') {
   font-family: 'Nunito', sans-serif;
   font-weight: 700;
   cursor: pointer;
-  box-shadow: 0 4px 20px rgba(232,114,74,0.45);
+  box-shadow: 0 4px 20px rgba(181,50,58,0.45);
   display: flex;
   align-items: center;
   gap: 10px;
@@ -295,7 +295,7 @@ if (document.readyState === 'loading') {
   transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
   letter-spacing: 0.01em;
 }
-.call-me-fab:hover { background: #D4613B; transform: scale(1.04); box-shadow: 0 6px 24px rgba(232,114,74,0.5); }
+.call-me-fab:hover { background: #93262D; transform: scale(1.04); box-shadow: 0 6px 24px rgba(181,50,58,0.5); }
 .call-me-fab:active { transform: scale(0.97); }
 .call-me-fab.sent { background: #5DAA7A; box-shadow: 0 4px 20px rgba(93,170,122,0.4); cursor: default; }
 .call-me-fab:disabled { cursor: default; }
@@ -530,20 +530,20 @@ if (document.readyState === 'loading') {
           </div>
         </div>
       </div>
-      <div style="margin-top:16px;padding-top:14px;border-top:1px solid #F2E8D8;">
-        <button onclick="showHealthChart()" style="background:#FEF4EC;border:1.5px solid #E2D5C5;border-radius:10px;padding:9px 18px;font-size:14px;font-family:'Nunito',sans-serif;font-weight:600;color:#8C6A50;cursor:pointer;">📊 See my last 7 days</button>
+      <div style="margin-top:16px;padding-top:14px;border-top:1px solid #E6DFCB;">
+        <button onclick="showHealthChart()" style="background:#F6F2E6;border:1.5px solid #E2D5C5;border-radius:10px;padding:9px 18px;font-size:14px;font-family:'Nunito',sans-serif;font-weight:600;color:#8C6A50;cursor:pointer;">📊 See my last 7 days</button>
       </div>
     </div>
 
     <div class="modal-overlay" id="health-chart-modal">
       <div class="modal" style="max-width:580px;">
-        <div class="modal-header" style="background:#E8724A;">
+        <div class="modal-header" style="background:#B5323A;">
           <h2>My last 7 days 📊</h2>
           <button class="modal-close" onclick="closeHealthChart()">×</button>
         </div>
         <div class="modal-body">
           <canvas id="health-canvas" width="520" height="280" style="width:100%;max-width:520px;"></canvas>
-          <p style="font-size:12px;color:#B88B6A;margin-top:12px;font-style:italic;">Blue bars = water bottles. Green dot = went to lunch. Orange dot = went to dinner.</p>
+          <p style="font-size:12px;color:#4F7461;margin-top:12px;font-style:italic;">Blue bars = water bottles. Green dot = went to lunch. Red dot = went to dinner.</p>
         </div>
       </div>
     </div>
@@ -559,13 +559,13 @@ if (document.readyState === 'loading') {
             <p class="game-desc" id="saved-game-desc"></p>
             <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
               <a class="game-btn" id="saved-game-btn" href="#" target="_blank" style="background:#5DAA7A;">Play again →</a>
-              <button onclick="removeSavedGame()" style="background:none;border:none;font-size:12px;color:#B88B6A;cursor:pointer;text-decoration:underline;font-family:'Nunito',sans-serif;">Remove from saved</button>
+              <button onclick="removeSavedGame()" style="background:none;border:none;font-size:12px;color:#4F7461;cursor:pointer;text-decoration:underline;font-family:'Nunito',sans-serif;">Remove from saved</button>
             </div>
           </div>
         </div>
       </div>
       <div id="daily-game-section">
-        <p style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#B88B6A;margin:0 0 8px;" id="daily-game-label">Today's suggestion</p>
+        <p style="font-size:12px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#4F7461;margin:0 0 8px;" id="daily-game-label">Today's suggestion</p>
         <div class="game-item">
           <div class="game-icon" id="game-icon">🫧</div>
           <div>
@@ -573,7 +573,7 @@ if (document.readyState === 'loading') {
             <p class="game-desc" id="game-desc">A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!</p>
             <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
               <a class="game-btn" id="game-btn" href="https://www.bubbleshooter.net" target="_blank">Play now →</a>
-              <button onclick="saveGame()" id="save-game-btn" style="background:#fff;color:#B88B6A;border:1.5px solid #E2D5C5;border-radius:9px;padding:7px 14px;font-size:13px;font-family:'Nunito',sans-serif;font-weight:600;cursor:pointer;">⭐ Save this game</button>
+              <button onclick="saveGame()" id="save-game-btn" style="background:#fff;color:#4F7461;border:1.5px solid #E2D5C5;border-radius:9px;padding:7px 14px;font-size:13px;font-family:'Nunito',sans-serif;font-weight:600;cursor:pointer;">⭐ Save this game</button>
             </div>
           </div>
         </div>
@@ -621,7 +621,7 @@ if (document.readyState === 'loading') {
 <div class="modal-overlay" id="pv-modal">
   <div class="modal">
     <div class="modal-header">
-      <h2>Park View Villas — August 2026</h2>
+      <h2>Park View Villas — December 2026</h2>
       <button class="modal-close" onclick="closePvModal()">×</button>
     </div>
     <div class="modal-body">
@@ -741,37 +741,70 @@ loadMeals();
 
 // ── PARK VIEW DATA ──
 const pvItems = [
-  { date:'2026-08-03', time:'3:00pm',  name:"1950s & 60s Doo Wop Dancing with Meg & Tam", type:'event' },
-  { date:'2026-08-04', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
-  { date:'2026-08-04', time:'2:00pm',  name:'Shopping Trip: Safeway', type:'outing' },
-  { date:'2026-08-05', time:'3:00pm',  name:'Happy Hour & Music: OPUS "Olympic Peninsula Ukulele Strummers"', type:'music' },
-  { date:'2026-08-06', time:'2:00pm',  name:'Explore: Country Aire — "Popular Deli with Delicious Sandwiches"', type:'outing' },
-  { date:'2026-08-06', time:'3:00pm',  name:"Friends & Family Root Beer Floats & '50s & '60s Vinyl Records with Megan & Tammy", type:'event' },
-  { date:'2026-08-07', time:'3:00pm',  name:'Happy Hour & Music: Dan & Anna', type:'music' },
-  { date:'2026-08-10', time:'2:00pm',  name:'Ice Cream & Trivia', type:'event' },
-  { date:'2026-08-11', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
-  { date:'2026-08-11', time:'2:00pm',  name:'Shopping Trip: Walmart', type:'outing' },
-  { date:'2026-08-12', time:'3:00pm',  name:'Happy Hour & Music: The Secords', type:'music' },
-  { date:'2026-08-13', time:'12:00pm', name:'Explore: Mariner Café & Ross', type:'outing' },
-  { date:'2026-08-13', time:'2:00pm',  name:'Hot Dogs, Sodas & Beers with Keith', type:'event' },
-  { date:'2026-08-14', time:'3:00pm',  name:'Happy Hour & Music: Juan de Fuca Harmony Group — Luau Cocktails', type:'music' },
-  { date:'2026-08-17', time:'3:00pm',  name:'Line Dancing with Meg & Tam', type:'event' },
-  { date:'2026-08-18', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
-  { date:'2026-08-18', time:'2:00pm',  name:'Shopping Trip: Safeway', type:'outing' },
-  { date:'2026-08-19', time:'3:00pm',  name:'Happy Hour: Cow Folk & Cornbread — "Games & Laughter" with Meg & Tam', type:'music' },
-  { date:'2026-08-20', time:'2:00pm',  name:'Explore: Port Angeles Goodwill', type:'outing' },
-  { date:'2026-08-21', time:'3:00pm',  name:'Happy Hour & Music: Ty Schlung', type:'music' },
-  { date:'2026-08-25', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
-  { date:'2026-08-25', time:'2:00pm',  name:'Shopping Trip: Walmart', type:'outing' },
-  { date:'2026-08-26', time:'2:00pm',  name:'Food Demo with Brian: Aqua Fresca', type:'event' },
-  { date:'2026-08-26', time:'3:00pm',  name:'Happy Hour & Music: Dennis Blair', type:'music' },
-  { date:'2026-08-27', time:'2:00pm',  name:'Explore: Elwha Casino with Tammy B.', type:'outing' },
-  { date:'2026-08-27', time:'2:00pm',  name:'Pictionary & Soda Pops with Anthony', type:'event' },
-  { date:'2026-08-27', time:'3:00pm',  name:'Summer Flower Arrangements with Charity', type:'event' },
-  { date:'2026-08-28', time:'3:00pm',  name:'Happy Hour & Music: Buck Ellard — "Radio Host & Country Lead Singer"', type:'music' },
-  { date:'2026-08-30', time:'2:00pm',  name:'Margaritas & Jimmy Buffett with Beach Trivia', type:'event' },
-  { date:'2026-08-31', time:'2:00pm',  name:'Ice Cream Treats Outside & Reminisce', type:'event' },
-].sort((a,b) => a.date !== b.date ? a.date.localeCompare(b.date) : a.time.localeCompare(b.time));
+  { date:'2026-12-01', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
+  { date:'2026-12-01', time:'2:00pm',  name:'Shopping Trip: Safeway', type:'outing' },
+  { date:'2026-12-02', time:'3:00pm',  name:'Happy Hour & Music: Derek Stallman — "Fiddle Tunes"', type:'music' },
+  { date:'2026-12-03', time:'12:00pm', name:"Explore: Tendy's Garden", type:'outing' },
+  { date:'2026-12-03', time:'3:00pm',  name:'Food Demo with Brian: Holiday Eggnogs', type:'event' },
+  { date:'2026-12-04', time:'2:00pm',  name:'Arts & Crafts: Paint Swirl Christmas Ornaments', type:'event' },
+  { date:'2026-12-04', time:'3:00pm',  name:'Happy Hour & Music: Claudia Nash — "Holiday Sing-a-longs"', type:'music' },
+  { date:'2026-12-05', time:'11:00am', name:"Studio 360 Children's Christmas Dance Performance", type:'event' },
+  { date:'2026-12-05', time:'1:15pm',  name:'The Nutcracker by P.A. City Ballet at Field Arts & Event Hall (pre-order, residents only)', type:'event' },
+  { date:'2026-12-07', time:'2:00pm',  name:'Big Scoop Ice Cream & Winter Trivia', type:'event' },
+  { date:'2026-12-07', time:'3:00pm',  name:'Line Dancing with Megan & Tammy', type:'event' },
+  { date:'2026-12-08', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
+  { date:'2026-12-08', time:'2:00pm',  name:'Shopping Trip: Walmart', type:'outing' },
+  { date:'2026-12-09', time:'3:00pm',  name:'Happy Hour & Music: The Secords — "Crowd Favorite"', type:'music' },
+  { date:'2026-12-10', time:'2:00pm',  name:'Explore: Port Angeles Goodwill', type:'outing' },
+  { date:'2026-12-10', time:'2:00pm',  name:'Hot Dogs, Sodas & Beers with Keith', type:'event' },
+  { date:'2026-12-10', time:'3:00pm',  name:'Pet Visit: Bella Rose', type:'event' },
+  { date:'2026-12-11', time:'2:00pm',  name:'Arts & Crafts: Frozen Ice Crystal Pinecones', type:'event' },
+  { date:'2026-12-11', time:'3:00pm',  name:'Happy Hour & Music: Ty Schlung — Vocals & Guitar', type:'music' },
+  { date:'2026-12-12', time:'3:00pm',  name:'Gingerbread Village Decorating', type:'event' },
+  { date:'2026-12-13', time:'3:00pm',  name:'Gingerbread Village Decorating', type:'event' },
+  { date:'2026-12-14', time:'11:00am', name:'Wellness Clinic with Verna (11am–1pm)', type:'event' },
+  { date:'2026-12-14', time:'2:00pm',  name:'Big Scoop Ice Cream with Tammy', type:'event' },
+  { date:'2026-12-14', time:'3:00pm',  name:'Line Dancing with Megan & Tammy', type:'event' },
+  { date:'2026-12-15', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
+  { date:'2026-12-15', time:'2:00pm',  name:'Shopping Trip: Safeway', type:'outing' },
+  { date:'2026-12-15', time:'3:00pm',  name:'Christmas Earring Making with Marti & Bert', type:'event' },
+  { date:'2026-12-16', time:'3:00pm',  name:'Happy Hour & Music: OPUS — "Olympic Peninsula Ukulele Strummers"', type:'music' },
+  { date:'2026-12-17', time:'1:30pm',  name:'Town Hall Meeting', type:'event' },
+  { date:'2026-12-17', time:'3:00pm',  name:'Juan de Fuca Harmony Group — "\'Tis the Season"', type:'music' },
+  { date:'2026-12-17', time:'6:30pm',  name:'Explore: Neighborhood Christmas Light Tour with Dee', type:'outing' },
+  { date:'2026-12-18', time:'2:00pm',  name:'Arts & Crafts: Personalized Scrabble Letter Ornaments', type:'event' },
+  { date:'2026-12-18', time:'3:00pm',  name:'Ugly Sweater Day! 🎄', type:'event' },
+  { date:'2026-12-18', time:'3:00pm',  name:'Happy Hour & Music: Carlos Xavier — "Flute Storyteller"', type:'music' },
+  { date:'2026-12-18', time:'4:00pm',  name:'Christmas Flower Centerpieces with Charity', type:'event' },
+  { date:'2026-12-19', time:'11:00am', name:'Friends & Family Christmas Luncheon — first seating (11:00–12:30)', type:'event' },
+  { date:'2026-12-19', time:'1:00pm',  name:'Friends & Family Christmas Luncheon — second seating (1:00–2:30)', type:'event' },
+  { date:'2026-12-20', time:'3:00pm',  name:'Christmas Cookie Decorating', type:'event' },
+  { date:'2026-12-21', time:'2:00pm',  name:'Ice Cream Floats', type:'event' },
+  { date:'2026-12-21', time:'3:00pm',  name:'Kip Tullin — "Christmas Accordion Sing-alongs"', type:'music' },
+  { date:'2026-12-22', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
+  { date:'2026-12-22', time:'2:00pm',  name:'Shopping Trip: Walmart', type:'outing' },
+  { date:'2026-12-23', time:'3:00pm',  name:'Happy Hour & Music: Dennis Blair', type:'music' },
+  { date:'2026-12-24', time:'1:00pm',  name:'Explore: Last Minute Christmas Shopping at Walmart with Dee', type:'outing' },
+  { date:'2026-12-24', time:'2:00pm',  name:'2nd Annual Whoville Pajama Party with Megan & Tammy', type:'event' },
+  { date:'2026-12-25', time:'2:00pm',  name:'Arts & Crafts: No-Sew Sock Snowman', type:'event' },
+  { date:'2026-12-25', time:'3:00pm',  name:'Happy Hour & Music: Buck Ellard — "Classic Country"', type:'music' },
+  { date:'2026-12-28', time:'2:00pm',  name:'Sparkling Wine Tasting & Pairing with Marti & Bert (RSVP)', type:'event' },
+  { date:'2026-12-29', time:'10:00am', name:'Medical Shuttle & Quick Express', type:'outing' },
+  { date:'2026-12-29', time:'2:00pm',  name:'Shopping Trip: Safeway', type:'outing' },
+  { date:'2026-12-30', time:'3:00pm',  name:'Happy Hour & Music: Dan & Anna', type:'music' },
+  { date:'2026-12-31', time:'11:30am', name:"Noon Year's Eve Luncheon", type:'event' },
+  { date:'2026-12-31', time:'2:00pm',  name:'Explore: Elwha Casino with Tammy B.', type:'outing' },
+  { date:'2026-12-31', time:'3:00pm',  name:"New Year's Eve Mocktails, Cocktails & Jeopardy", type:'event' },
+].sort((a,b) => a.date !== b.date ? a.date.localeCompare(b.date) : pvMinutes(a.time) - pvMinutes(b.time));
+
+// Turns '1:15pm' into minutes after midnight so times sort correctly
+function pvMinutes(t) {
+  const m = t.match(/(\d+):(\d+)\s*(am|pm)/i);
+  if (!m) return 0;
+  let h = Number(m[1]) % 12;
+  if (m[3].toLowerCase() === 'pm') h += 12;
+  return h * 60 + Number(m[2]);
+}
 
 function pvIcon(t) { return t==='outing'?'🚌':t==='music'?'🎵':'🎉'; }
 function pvTag(t) {
@@ -799,13 +832,13 @@ function renderPvNext3() {
   const upcoming=pvItems.filter(e=>e.date>=today);
   const days=[]; for(const e of upcoming){if(!days.includes(e.date))days.push(e.date);if(days.length===3)break;}
   const el=document.getElementById('pv-next3');
-  if(!days.length){el.innerHTML='<p style="font-size:14px;color:#B88B6A;font-style:italic;">No more events this month!</p>';return;}
+  if(!days.length){el.innerHTML='<p style="font-size:14px;color:#4F7461;font-style:italic;">No more events this month!</p>';return;}
   let html='';
   for(const day of days){
     const evts=upcoming.filter(e=>e.date===day);
     html+=`<div class="pv-day-group"><p class="pv-day-label">${friendlyDate(day)}</p>`;
     for(const e of evts) {
-      const rsvpNote = e.type==='outing' ? '<span style="font-size:11px;color:#4A6FA5;margin-left:6px;">• Meet in lobby 15 min early</span>' : '';
+      const rsvpNote = e.type==='outing' ? '<span style="font-size:11px;color:#1E5A43;margin-left:6px;">• Meet in lobby 15 min early</span>' : '';
       html+=`<div class="pv-event"><span class="pv-event-icon">${pvIcon(e.type)}</span><span class="pv-event-time">${e.time}</span><span class="pv-event-name">${e.name}${pvTag(e.type)}${rsvpNote}</span></div>`;
     }
     html+='</div>';
@@ -822,7 +855,7 @@ function renderPvModal(id,items){
     for(const e of grouped[day]) html+=`<div class="modal-event"><span class="modal-event-time">${pvIcon(e.type)} ${e.time}</span><span class="modal-event-name">${e.name}${pvTag(e.type)}</span></div>`;
     html+='</div>';
   }
-  document.getElementById(id).innerHTML=html||'<p style="font-size:14px;color:#B88B6A;font-style:italic;">Nothing this month.</p>';
+  document.getElementById(id).innerHTML=html||'<p style="font-size:14px;color:#4F7461;font-style:italic;">Nothing this month.</p>';
 }
 function openPvModal(){
   renderPvModal('modal-all',pvItems);
@@ -1044,7 +1077,7 @@ function removeSavedGame() {
     document.getElementById('saved-game-section').style.display = 'none';
     document.getElementById('daily-game-label').textContent = "Today's suggestion";
     const btn = document.getElementById('save-game-btn');
-    btn.textContent = '⭐ Save this game'; btn.disabled = false; btn.style.borderColor = '#E2D5C5'; btn.style.color = '#B88B6A';
+    btn.textContent = '⭐ Save this game'; btn.disabled = false; btn.style.borderColor = '#E2D5C5'; btn.style.color = '#4F7461';
   } catch(e) {}
 }
 loadSavedGame();
@@ -1068,12 +1101,12 @@ function renderHealthChart() {
   const pad = {top:30,right:20,bottom:60,left:40};
   const cw = W-pad.left-pad.right, ch = H-pad.top-pad.bottom;
   const barW = cw/days.length, maxW = Math.max(...water, 4);
-  ctx.fillStyle='#FEF9F2'; ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#FBF9F3'; ctx.fillRect(0,0,W,H);
   for(let i=0;i<=4;i++){
     const y=pad.top+ch-(i/4)*ch;
-    ctx.strokeStyle='#F2E8D8'; ctx.lineWidth=1;
+    ctx.strokeStyle='#E6DFCB'; ctx.lineWidth=1;
     ctx.beginPath(); ctx.moveTo(pad.left,y); ctx.lineTo(pad.left+cw,y); ctx.stroke();
-    ctx.fillStyle='#B88B6A'; ctx.font='11px Nunito,sans-serif'; ctx.textAlign='right';
+    ctx.fillStyle='#4F7461'; ctx.font='11px Nunito,sans-serif'; ctx.textAlign='right';
     ctx.fillText((i/4*maxW).toFixed(1),pad.left-5,y+4);
   }
   days.forEach((day,i) => {
@@ -1081,7 +1114,7 @@ function renderHealthChart() {
     ctx.fillStyle='#7EC8E3'; ctx.fillRect(x, pad.top+ch-wh, bw, wh);
     ctx.fillStyle = lunch[i] ? '#5DAA7A' : '#E2D5C5';
     ctx.beginPath(); ctx.arc(x+bw*1.8, pad.top+ch-8, 7, 0, Math.PI*2); ctx.fill();
-    ctx.fillStyle = dinner[i] ? '#E8724A' : '#E2D5C5';
+    ctx.fillStyle = dinner[i] ? '#B5323A' : '#E2D5C5';
     ctx.beginPath(); ctx.arc(x+bw*3.2, pad.top+ch-8, 7, 0, Math.PI*2); ctx.fill();
     ctx.fillStyle='#8C6A50'; ctx.font='10px Nunito,sans-serif'; ctx.textAlign='center';
     ctx.fillText(day.split(',')[0], pad.left+i*barW+barW/2, H-pad.bottom+16);
@@ -1091,7 +1124,7 @@ function renderHealthChart() {
   ctx.fillText('Water (bottles)',pad.left+15,H-11);
   ctx.fillStyle='#5DAA7A'; ctx.beginPath(); ctx.arc(pad.left+120,H-15,5,0,Math.PI*2); ctx.fill();
   ctx.fillStyle='#5C4030'; ctx.fillText('Lunch',pad.left+128,H-11);
-  ctx.fillStyle='#E8724A'; ctx.beginPath(); ctx.arc(pad.left+175,H-15,5,0,Math.PI*2); ctx.fill();
+  ctx.fillStyle='#B5323A'; ctx.beginPath(); ctx.arc(pad.left+175,H-15,5,0,Math.PI*2); ctx.fill();
   ctx.fillStyle='#5C4030'; ctx.fillText('Dinner',pad.left+183,H-11);
 }
 </script>
