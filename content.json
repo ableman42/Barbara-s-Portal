@@ -1,79 +1,79 @@
 {
-  "date_display": "Sunday, December 13",
+  "date_display": "Tuesday, December 15",
   "quote": {
-    "text": "In the midst of winter, I found there was, within me, an invincible summer.",
-    "author": "Albert Camus"
+    "text": "In every walk with nature, one receives far more than he seeks.",
+    "author": "John Muir"
   },
   "fun_fact": {
-    "text": "In Hungary, December 13th is Luca Day (Luca napja). Families traditionally plant wheat seeds in a small dish on this day. If the green sprouts are tall by Christmas Eve, it is said to bring a good year ahead.",
+    "text": "In Hungary, a favorite Christmas tradition is szaloncukor, a fondant candy wrapped in shiny foil and hung on the Christmas tree. Children are allowed to sneak one off the branches now and then, so the tree slowly gets emptier as Christmas gets closer!",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Ocean life",
-    "title": "Humpback Whale Facts",
-    "teaser": "Learn about the gentle giants that sing, leap, and travel thousands of miles along the Pacific coast. They are sometimes spotted in the waters near your own Olympic Peninsula.",
-    "url": "https://www.nationalgeographic.com/animals/mammals/facts/humpback-whale"
+    "meta": "5 min · Olympic wildlife",
+    "title": "Roosevelt Elk of Olympic National Park",
+    "teaser": "Meet the gentle giants who roam the rainforest valleys of your own Olympic Peninsula. Learn how they live, and where they like to spend the winter months.",
+    "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
   },
   "medium_read": {
-    "meta": "15 min · Hungarian travel",
-    "title": "Budapest: The Pearl of the Danube",
-    "teaser": "Take a stroll through the history of Hungary's beautiful capital, with its grand bridges, thermal baths, and castle hill. A lovely way to visit the homeland from your armchair.",
-    "url": "https://www.britannica.com/place/Budapest"
+    "meta": "15 min · Nature & rivers",
+    "title": "Elwha River Restoration",
+    "teaser": "Right near Port Angeles, a river was set free after many years, and the salmon came home. It is a hopeful story about nature healing itself.",
+    "url": "https://www.nps.gov/olym/learn/nature/elwha-ecosystem-restoration.htm"
   },
   "long_read": {
-    "meta": "35 min · Nature",
-    "title": "Visiting the Hoh Rain Forest",
-    "teaser": "Wander through mossy giants and ferny green hallways in one of the quietest places in America. It is right in your own backyard on the Olympic Peninsula.",
-    "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm"
+    "meta": "35 min · Hungary",
+    "title": "Hungary: The Land and Its People",
+    "teaser": "Take a cozy armchair tour of the country where you were born, with its rivers, plains, cities, and long history. A lovely way to remember the home of Ildiko.",
+    "url": "https://www.britannica.com/place/Hungary"
   },
   "port_angeles": {
-    "icon": "🎨",
-    "title": "Webster's Woods Art Park",
-    "description": "Next to the Port Angeles Fine Arts Center sits a peaceful woodland dotted with playful outdoor sculptures. It makes a lovely place for a gentle walk among the trees, with views of the Strait of Juan de Fuca nearby.",
-    "link_text": "Visit the Fine Arts Center",
-    "link_url": "https://www.pafac.org"
+    "icon": "🦆",
+    "title": "Winter Birds at Ediz Hook",
+    "description": "Ediz Hook is a long, curving sand spit that reaches out into the Strait of Juan de Fuca and shelters Port Angeles harbor. In winter it is a lovely place to watch for ducks, grebes, and other seabirds bobbing on the water. Bring a warm coat and a thermos of something hot!",
+    "link_text": "Learn about Ediz Hook",
+    "link_url": "https://en.wikipedia.org/wiki/Ediz_Hook"
   },
   "puzzle_1": {
-    "question": "Luca wheat is planted on December 13th. From then until Christmas Eve on December 24th, it has ___ days to grow.",
-    "answer": 11,
+    "question": "The Rubik's Cube was invented by a Hungarian, Ernő Rubik. It has ___ different colors.",
+    "answer": 6,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Eleven days it is. Just enough time for little green sprouts to appear.",
-    "close_response": "So close, Barbara! It is 11 days from December 13th to December 24th. Well done!",
-    "wrong_response": "That's okay, Barbara! The answer is 11 days. From the 13th to the 24th, the little wheat sprouts have 11 days to grow.",
-    "learn_more_text": "St. Lucy's Day has been celebrated across Europe for centuries as a festival of light in the darkest days of winter. In Hungary, it is known for the Luca wheat tradition.",
-    "learn_more_url": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day",
+    "correct_response": "Wonderful, Barbara! Yes, six colors. And a Hungarian invented it!",
+    "close_response": "So close! Take one more look. It is just a tiny bit different.",
+    "wrong_response": "Good try! The answer is 6. The cube has six colors, one for each side.",
+    "learn_more_text": "Ernő Rubik, a Hungarian professor, invented the cube in 1974 to help his students understand 3D shapes. It became one of the best-selling toys of all time.",
+    "learn_more_url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
     "learn_more_label": "Read more — Wikipedia"
   },
   "puzzle_2": {
-    "question": "Which Hungarian word means 'thank you'?",
+    "question": "Which word means 'to shine with a soft, flickering light'?",
     "options": [
-      "Szia",
-      "Kérem",
-      "Köszönöm",
-      "Igen"
+      "Tumble",
+      "Mumble",
+      "Glimmer",
+      "Shatter"
     ],
     "correct_index": 2,
-    "correct_response": "Köszönöm indeed, Barbara! You know your Hungarian well. Nagyon jó!",
-    "wrong_response": "Good try, Barbara! The answer is 'Köszönöm', which means 'thank you'. 'Szia' is hello, 'Kérem' is please, and 'Igen' is yes.",
-    "learn_more_text": "Hungarian is one of the few major European languages not related to its neighbors. It belongs to the Uralic family, along with Finnish and Estonian.",
-    "learn_more_url": "https://en.wikipedia.org/wiki/Hungarian_language",
-    "learn_more_label": "Read more — Wikipedia"
+    "correct_response": "Lovely, Barbara! Glimmer is just right, like candles twinkling on a winter evening.",
+    "wrong_response": "Nice try! The answer is 'glimmer', a soft, flickering light, like candlelight.",
+    "learn_more_text": "The word 'glimmer' has been used in English for hundreds of years. It can also mean a small sign of something hopeful, as in 'a glimmer of hope'.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/glimmer",
+    "learn_more_label": "Word meaning — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "Which black-and-white whale, the largest member of the dolphin family, is sometimes seen in the Strait of Juan de Fuca?",
+    "question": "Which famous river flows through Budapest, the capital of Hungary?",
     "options": [
-      "Beluga",
-      "Narwhal",
-      "Blue whale",
-      "Orca"
+      "Rhine",
+      "Seine",
+      "Danube",
+      "Thames"
     ],
-    "correct_index": 3,
-    "correct_response": "That's right, Barbara! The orca. Even though they are called killer whales, they are really the biggest dolphins, and they travel in close, loving family groups called pods.",
-    "wrong_response": "Nice try, Barbara! The answer is the orca. Orcas are the largest dolphins, and they live in close family pods in the waters of the Pacific Northwest.",
-    "learn_more_text": "Orcas live in tight family groups led by older females, and some pods have lived near the Pacific Northwest for generations.",
-    "learn_more_url": "https://www.fisheries.noaa.gov/species/killer-whale",
-    "learn_more_label": "Learn more — NOAA Fisheries"
+    "correct_index": 2,
+    "correct_response": "That's right, Barbara! The Danube. Budapest is often called the Pearl of the Danube.",
+    "wrong_response": "Good guess! The answer is the Danube. It runs right through the middle of Budapest.",
+    "learn_more_text": "The Danube is Europe's second-longest river and flows through or past ten countries. In Hungarian it is called the Duna.",
+    "learn_more_url": "https://www.britannica.com/place/Danube-River",
+    "learn_more_label": "Read more — Britannica"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-13T16:14:37.721876-07:00",
-  "date": "2026-12-13",
-  "is_laundry_day": true
+  "generated_at": "2026-12-15T04:54:51.520733-07:00",
+  "date": "2026-12-15",
+  "is_laundry_day": false
 }
