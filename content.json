@@ -1,79 +1,79 @@
 {
-  "date_display": "Tuesday, December 15",
+  "date_display": "Wednesday, December 16",
   "quote": {
-    "text": "In every walk with nature, one receives far more than he seeks.",
-    "author": "John Muir"
+    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
+    "author": "Albert Camus"
   },
   "fun_fact": {
-    "text": "In Hungary, a favorite Christmas tradition is szaloncukor, a fondant candy wrapped in shiny foil and hung on the Christmas tree. Children are allowed to sneak one off the branches now and then, so the tree slowly gets emptier as Christmas gets closer!",
+    "text": "In Hungary, the traditional Christmas tree is often decorated with szaloncukor, which are fruit-flavored candies in shiny wrappers. The tree is both pretty and tasty, and children are allowed to nibble the candies right off the branches!",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Olympic wildlife",
-    "title": "Roosevelt Elk of Olympic National Park",
-    "teaser": "Meet the gentle giants who roam the rainforest valleys of your own Olympic Peninsula. Learn how they live, and where they like to spend the winter months.",
-    "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
+    "meta": "5 min · Birds & nature",
+    "title": "The Christmas Bird Count",
+    "teaser": "Every winter, thousands of people across North America go outdoors to count the birds in their neighborhoods. Learn how this gentle tradition began and how it helps our feathered friends.",
+    "url": "https://www.audubon.org/conservation/science/christmas-bird-count"
   },
   "medium_read": {
-    "meta": "15 min · Nature & rivers",
-    "title": "Elwha River Restoration",
-    "teaser": "Right near Port Angeles, a river was set free after many years, and the salmon came home. It is a hopeful story about nature healing itself.",
-    "url": "https://www.nps.gov/olym/learn/nature/elwha-ecosystem-restoration.htm"
+    "meta": "15 min · Hungary",
+    "title": "Budapest: The Pearl of the Danube",
+    "teaser": "Explore the beautiful capital of Hungary, with its grand bridges, hillside castle, and warm thermal baths. Perhaps it will bring back some lovely memories.",
+    "url": "https://www.britannica.com/place/Budapest"
   },
   "long_read": {
-    "meta": "35 min · Hungary",
-    "title": "Hungary: The Land and Its People",
-    "teaser": "Take a cozy armchair tour of the country where you were born, with its rivers, plains, cities, and long history. A lovely way to remember the home of Ildiko.",
-    "url": "https://www.britannica.com/place/Hungary"
+    "meta": "35 min · Olympic Peninsula history",
+    "title": "History and Culture of Olympic National Park",
+    "teaser": "Discover the people and stories of the Olympic Peninsula, from the first Native peoples to the pioneers who settled near Port Angeles. A cozy read for a quiet winter afternoon.",
+    "url": "https://www.nps.gov/olym/learn/historyculture/index.htm"
   },
   "port_angeles": {
     "icon": "🦆",
     "title": "Winter Birds at Ediz Hook",
-    "description": "Ediz Hook is a long, curving sand spit that reaches out into the Strait of Juan de Fuca and shelters Port Angeles harbor. In winter it is a lovely place to watch for ducks, grebes, and other seabirds bobbing on the water. Bring a warm coat and a thermos of something hot!",
-    "link_text": "Learn about Ediz Hook",
-    "link_url": "https://en.wikipedia.org/wiki/Ediz_Hook"
+    "description": "Ediz Hook is a long, curving sandy spit that reaches into the Strait of Juan de Fuca and shelters Port Angeles Harbor. In winter it's a lovely place to watch for loons, grebes, and other seabirds, even from the warmth of a parked car. The mountains across the water make a beautiful view.",
+    "link_text": "Explore Port Angeles",
+    "link_url": "https://www.portangeles.org"
   },
   "puzzle_1": {
-    "question": "The Rubik's Cube was invented by a Hungarian, Ernő Rubik. It has ___ different colors.",
+    "question": "A Rubik's Cube, invented by Hungarian Ernő Rubik, has ___ sides, each in a different color.",
     "answer": 6,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, six colors. And a Hungarian invented it!",
-    "close_response": "So close! Take one more look. It is just a tiny bit different.",
-    "wrong_response": "Good try! The answer is 6. The cube has six colors, one for each side.",
-    "learn_more_text": "Ernő Rubik, a Hungarian professor, invented the cube in 1974 to help his students understand 3D shapes. It became one of the best-selling toys of all time.",
-    "learn_more_url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
-    "learn_more_label": "Read more — Wikipedia"
+    "correct_response": "Wonderful, Barbara! Yes, six sides. Hungary should be proud of this clever invention!",
+    "close_response": "So close! It's six sides, one for each color. Very nicely done.",
+    "wrong_response": "A good try! The answer is 6. The cube has six sides, each with its own color.",
+    "learn_more_text": "Ernő Rubik, a Hungarian professor, invented the cube in 1974 to help his students understand three-dimensional shapes. It went on to become one of the best-selling toys in the world.",
+    "learn_more_url": "https://www.britannica.com/topic/Rubiks-Cube",
+    "learn_more_label": "Learn more — Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'to shine with a soft, flickering light'?",
+    "question": "Which word means 'calm, peaceful, and untroubled'?",
     "options": [
-      "Tumble",
-      "Mumble",
-      "Glimmer",
-      "Shatter"
+      "Boisterous",
+      "Brisk",
+      "Serene",
+      "Frantic"
     ],
     "correct_index": 2,
-    "correct_response": "Lovely, Barbara! Glimmer is just right, like candles twinkling on a winter evening.",
-    "wrong_response": "Nice try! The answer is 'glimmer', a soft, flickering light, like candlelight.",
-    "learn_more_text": "The word 'glimmer' has been used in English for hundreds of years. It can also mean a small sign of something hopeful, as in 'a glimmer of hope'.",
-    "learn_more_url": "https://www.merriam-webster.com/dictionary/glimmer",
-    "learn_more_label": "Word meaning — Merriam-Webster"
+    "correct_response": "Yes, serene! Just like a quiet morning on the Strait of Juan de Fuca. Well done, Barbara!",
+    "wrong_response": "Good try! The word is 'serene,' which means calm and peaceful, like still water at sunrise.",
+    "learn_more_text": "The word 'serene' comes from the Latin 'serenus,' meaning clear or fair, and was first used to describe calm, bright weather.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/serene",
+    "learn_more_label": "Learn more — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "Which famous river flows through Budapest, the capital of Hungary?",
+    "question": "Which famous river flows through the city of Budapest, Hungary?",
     "options": [
       "Rhine",
       "Seine",
-      "Danube",
-      "Thames"
+      "Thames",
+      "Danube"
     ],
-    "correct_index": 2,
-    "correct_response": "That's right, Barbara! The Danube. Budapest is often called the Pearl of the Danube.",
-    "wrong_response": "Good guess! The answer is the Danube. It runs right through the middle of Budapest.",
-    "learn_more_text": "The Danube is Europe's second-longest river and flows through or past ten countries. In Hungarian it is called the Duna.",
+    "correct_index": 3,
+    "correct_response": "That's right, the Danube! It divides Budapest into two halves, Buda and Pest. Lovely work, Barbara!",
+    "wrong_response": "Nice try! It's the Danube. This river splits Budapest into two parts, hilly Buda on one side and flat Pest on the other.",
+    "learn_more_text": "The Danube flows through ten countries, more than any other river in the world. Its Hungarian name is Duna.",
     "learn_more_url": "https://www.britannica.com/place/Danube-River",
-    "learn_more_label": "Read more — Britannica"
+    "learn_more_label": "Learn more — Britannica"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-15T04:54:51.520733-07:00",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T00:19:55.225686-07:00",
+  "date": "2026-12-16",
   "is_laundry_day": false
 }
