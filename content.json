@@ -1,78 +1,78 @@
 {
-  "date_display": "Thursday, December 17",
+  "date_display": "Friday, December 18",
   "quote": {
     "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
     "author": "Albert Camus"
   },
   "fun_fact": {
-    "text": "In Hungary, many families hang szaloncukor on their Christmas trees. These are fondant candies wrapped in shiny, colorful foil. Children love to sneak them off the branches all through December!",
+    "text": "In Hungary, a beloved Christmas treat is szaloncukor, a fondant candy wrapped in shiny paper and hung from the Christmas tree. Families nibble them right off the branches through the holidays, so the tree slowly gets a little less sweet each day!",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Wildlife",
-    "title": "Roosevelt Elk of Olympic National Park",
-    "teaser": "Gentle giants roam the rainforest valleys just up the road from Port Angeles. Meet the elk that call the Olympic Peninsula home.",
-    "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
+    "meta": "5 min · Ocean life",
+    "title": "Sea Otters: The Playful Fur-Coated Swimmers",
+    "teaser": "Sea otters have the thickest fur of any animal and sometimes hold paws while they float and sleep. Meet the charming creatures who call the Pacific coast home.",
+    "url": "https://www.britannica.com/animal/sea-otter"
   },
   "medium_read": {
-    "meta": "15 min · Hungarian culture",
+    "meta": "15 min · Hungarian history",
     "title": "Budapest: The Pearl of the Danube",
-    "teaser": "Take a stroll through the beautiful capital where the river Danube winds past castles, bridges, and famous thermal baths. A little visit to a place close to the heart of every Hungarian.",
+    "teaser": "Wander through the story of Hungary's grand capital, with its thermal baths, castle hill, and beautiful bridges over the Danube. A cozy armchair trip back to the heart of Hungary.",
     "url": "https://www.britannica.com/place/Budapest"
   },
   "long_read": {
-    "meta": "35 min · History",
-    "title": "The History and Culture of Olympic National Park",
-    "teaser": "Discover the people, stories, and pioneers who shaped the Olympic Peninsula, from the first native peoples to the settlers who followed. Settle in with a cup of tea and enjoy the journey through time.",
-    "url": "https://www.nps.gov/olym/learn/historyculture/index.htm"
+    "meta": "35 min · Nature and travel",
+    "title": "Exploring Olympic National Park",
+    "teaser": "Take your time exploring the mountains, rainforests, and wild coastline right in your own backyard. A lovely way to plan a future outing or relive favorite views.",
+    "url": "https://www.nps.gov/olym/index.htm"
   },
   "port_angeles": {
-    "icon": "🐙",
-    "title": "Meet the Sea Creatures at Feiro Marine Life Center",
-    "description": "Right on the City Pier in Port Angeles, the Feiro Marine Life Center lets you see starfish, anemones, and other creatures from the Strait of Juan de Fuca up close. It's a cozy way to enjoy the ocean on a chilly winter day. Check their hours before you go.",
-    "link_text": "Visit Feiro Marine Life Center",
-    "link_url": "https://www.feiromarinelifecenter.org"
+    "icon": "🌊",
+    "title": "Dungeness Spit: A Winter Walk by the Water",
+    "description": "Just east of Port Angeles, Dungeness Spit is one of the longest natural sand spits in the United States. Winter is a wonderful time to watch for seabirds and harbor seals, and a historic lighthouse stands at the far end.",
+    "link_text": "Visit Dungeness National Wildlife Refuge",
+    "link_url": "https://www.fws.gov/refuge/dungeness"
   },
   "puzzle_1": {
-    "question": "An octopus, like the giant Pacific octopus found near Port Angeles, has ___ hearts.",
-    "answer": 3,
+    "question": "A Rubik's Cube, invented by Hungarian Ernő Rubik, has ___ small colored squares on each of its six faces.",
+    "answer": 9,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! You got it. Three hearts is exactly right!",
-    "close_response": "So close! The octopus has three hearts. Good guess!",
-    "wrong_response": "Good try! The answer is 3. An octopus has three hearts, which is quite amazing.",
-    "learn_more_text": "Two of the octopus's hearts pump blood to its gills, and the third pumps blood to the rest of its body. Its blood is blue, too!",
-    "learn_more_url": "https://www.britannica.com/animal/octopus-cephalopod",
+    "correct_response": "Wonderful, Barbara! Yes, nine squares on each face, a three-by-three grid. Well done!",
+    "close_response": "So close! It's a little off, but you have the right idea. The answer is 9, a three-by-three grid.",
+    "wrong_response": "That's okay, it's a tricky one to picture! Each face has 9 squares, in three rows of three.",
+    "learn_more_text": "Ernő Rubik was a Hungarian professor who invented his cube in 1974 as a teaching tool. It went on to become one of the best-selling toys of all time.",
+    "learn_more_url": "https://www.britannica.com/topic/Rubiks-Cube",
     "learn_more_label": "Read more — Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'full of light; shining'?",
+    "question": "Which word means 'the shortest day of the year, when winter begins'?",
     "options": [
-      "Murky",
-      "Rustic",
-      "Luminous",
-      "Brittle"
+      "Equinox",
+      "Eclipse",
+      "Solstice",
+      "Meridian"
     ],
     "correct_index": 2,
-    "correct_response": "Lovely, Barbara! Luminous is exactly right. Just like the twinkling lights this time of year!",
-    "wrong_response": "Nice try! The answer is 'luminous', which means full of light and shining.",
-    "learn_more_text": "The word 'luminous' comes from the Latin word 'lumen', meaning light. You can see the same root in 'illuminate'.",
-    "learn_more_url": "https://www.merriam-webster.com/dictionary/luminous",
-    "learn_more_label": "Learn more — Merriam-Webster"
+    "correct_response": "Lovely, Barbara! Solstice is exactly right. The winter solstice is just a few days away, and then the days start getting longer again!",
+    "wrong_response": "Good guess! The answer is Solstice. The winter solstice is the shortest day of the year, and it's coming very soon.",
+    "learn_more_text": "The word solstice comes from Latin and means 'sun standing still.' After the winter solstice, daylight slowly grows a little longer each day.",
+    "learn_more_url": "https://www.britannica.com/science/solstice",
+    "learn_more_label": "Read more — Britannica"
   },
   "puzzle_3": {
-    "question": "What is the name of the largest lake in Central Europe, found in Hungary?",
+    "question": "Which famous river flows through the Hungarian capital of Budapest?",
     "options": [
-      "Lake Como",
-      "Lake Geneva",
-      "Lake Constance",
-      "Lake Balaton"
+      "Rhine",
+      "Seine",
+      "Thames",
+      "Danube"
     ],
     "correct_index": 3,
-    "correct_response": "Wonderful! Lake Balaton it is. Many Hungarians fondly call it the 'Hungarian Sea'.",
-    "wrong_response": "Good try! The answer is Lake Balaton. Hungarians often call it the 'Hungarian Sea', and it's a favorite summer vacation spot.",
-    "learn_more_text": "Lake Balaton is about 48 miles long, and it's very shallow in many places, so its water warms up nicely in summer. Families have enjoyed its shores for generations.",
-    "learn_more_url": "https://www.britannica.com/place/Lake-Balaton",
+    "correct_response": "Yes, the Danube! Beautifully done, Barbara. It's one of Europe's great rivers, and it flows right through the heart of Budapest.",
+    "wrong_response": "Nice try! It's the Danube. The Rhine, Seine, and Thames flow through other countries. The Danube is the river of Budapest.",
+    "learn_more_text": "The Danube flows through ten countries, more than any other river in the world. In Budapest it divides the old hilly Buda side from the flat Pest side.",
+    "learn_more_url": "https://www.britannica.com/place/Danube-River",
     "learn_more_label": "Read more — Britannica"
   },
   "game": {
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-17T12:37:27.840013-07:00",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T12:35:54.600101-07:00",
+  "date": "2026-12-18",
   "is_laundry_day": false
 }
