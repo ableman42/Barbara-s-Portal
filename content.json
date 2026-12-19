@@ -1,79 +1,79 @@
 {
-  "date_display": "Friday, December 18",
+  "date_display": "Saturday, December 19",
   "quote": {
     "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
     "author": "Albert Camus"
   },
   "fun_fact": {
-    "text": "In Hungary, a beloved Christmas treat is szaloncukor, a fondant candy wrapped in shiny paper and hung from the Christmas tree. Families nibble them right off the branches through the holidays, so the tree slowly gets a little less sweet each day!",
+    "text": "In Hungary, many families decorate their Christmas trees with szaloncukor, which are sweet candies wrapped in shiny colored foil. The name comes from the word for a fancy parlor, or 'salon.' Children often sneak a treat off the tree before Christmas Eve!",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Ocean life",
-    "title": "Sea Otters: The Playful Fur-Coated Swimmers",
-    "teaser": "Sea otters have the thickest fur of any animal and sometimes hold paws while they float and sleep. Meet the charming creatures who call the Pacific coast home.",
-    "url": "https://www.britannica.com/animal/sea-otter"
-  },
-  "medium_read": {
-    "meta": "15 min · Hungarian history",
+    "meta": "5 min · Hungarian culture",
     "title": "Budapest: The Pearl of the Danube",
-    "teaser": "Wander through the story of Hungary's grand capital, with its thermal baths, castle hill, and beautiful bridges over the Danube. A cozy armchair trip back to the heart of Hungary.",
+    "teaser": "Discover the story of Hungary's beautiful capital, with its grand bridges, warm thermal baths, and the river that runs through its heart. A lovely way to think of home today.",
     "url": "https://www.britannica.com/place/Budapest"
   },
+  "medium_read": {
+    "meta": "15 min · Ocean life",
+    "title": "Orcas: The Wolves of the Sea",
+    "teaser": "Learn how these graceful black-and-white whales live in close family groups and call out to one another with their own special sounds. Some of them swim right past Barbara's own Strait of Juan de Fuca.",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/orca"
+  },
   "long_read": {
-    "meta": "35 min · Nature and travel",
-    "title": "Exploring Olympic National Park",
-    "teaser": "Take your time exploring the mountains, rainforests, and wild coastline right in your own backyard. A lovely way to plan a future outing or relive favorite views.",
+    "meta": "35 min · Nature",
+    "title": "Olympic National Park: Mountains, Rain Forest, and Wild Coast",
+    "teaser": "Wander through glacier-capped peaks, mossy rain forests, and rugged beaches, all in one park right in your own backyard. Settle in with a cup of tea and enjoy a tour of the Olympic Peninsula.",
     "url": "https://www.nps.gov/olym/index.htm"
   },
   "port_angeles": {
-    "icon": "🌊",
-    "title": "Dungeness Spit: A Winter Walk by the Water",
-    "description": "Just east of Port Angeles, Dungeness Spit is one of the longest natural sand spits in the United States. Winter is a wonderful time to watch for seabirds and harbor seals, and a historic lighthouse stands at the far end.",
-    "link_text": "Visit Dungeness National Wildlife Refuge",
-    "link_url": "https://www.fws.gov/refuge/dungeness"
+    "icon": "🦆",
+    "title": "Ediz Hook: A Natural Sand Spit",
+    "description": "Ediz Hook is a long, curving finger of land that reaches out into the Strait of Juan de Fuca and shelters Port Angeles Harbor. In winter it is a lovely place to watch for seabirds, such as loons, grebes, and colorful harlequin ducks, with the Olympic Mountains behind you.",
+    "link_text": "Explore Port Angeles",
+    "link_url": "https://www.portangeles.org"
   },
   "puzzle_1": {
-    "question": "A Rubik's Cube, invented by Hungarian Ernő Rubik, has ___ small colored squares on each of its six faces.",
-    "answer": 9,
+    "question": "Budapest, the capital of Hungary, was created in 1873 when ___ cities (Buda, Óbuda, and Pest) joined together.",
+    "answer": 3,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, nine squares on each face, a three-by-three grid. Well done!",
-    "close_response": "So close! It's a little off, but you have the right idea. The answer is 9, a three-by-three grid.",
-    "wrong_response": "That's okay, it's a tricky one to picture! Each face has 9 squares, in three rows of three.",
-    "learn_more_text": "Ernő Rubik was a Hungarian professor who invented his cube in 1974 as a teaching tool. It went on to become one of the best-selling toys of all time.",
-    "learn_more_url": "https://www.britannica.com/topic/Rubiks-Cube",
-    "learn_more_label": "Read more — Britannica"
+    "correct_response": "Wonderful, Barbara! Yes, three cities joined together to become Budapest. Your Hungarian roots are showing!",
+    "close_response": "So close, Barbara! It was just a tiny bit different. The answer is 3: Buda, Óbuda, and Pest.",
+    "wrong_response": "That's a tricky one! The answer is 3. Buda, Óbuda, and Pest joined together in 1873 to become Budapest.",
+    "learn_more_text": "Buda and Óbuda sit on the hilly west bank of the Danube, while Pest spreads out across the flat east bank. Today the river and its bridges tie them all together.",
+    "learn_more_url": "https://www.britannica.com/place/Budapest",
+    "learn_more_label": "Read more about Budapest — Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'the shortest day of the year, when winter begins'?",
+    "question": "Which word means 'the shortest day of the year, when the sun seems to stand still'?",
     "options": [
       "Equinox",
       "Eclipse",
       "Solstice",
-      "Meridian"
+      "Zenith"
     ],
     "correct_index": 2,
-    "correct_response": "Lovely, Barbara! Solstice is exactly right. The winter solstice is just a few days away, and then the days start getting longer again!",
-    "wrong_response": "Good guess! The answer is Solstice. The winter solstice is the shortest day of the year, and it's coming very soon.",
-    "learn_more_text": "The word solstice comes from Latin and means 'sun standing still.' After the winter solstice, daylight slowly grows a little longer each day.",
+    "correct_response": "Yes, Barbara! Solstice is exactly right. And the winter solstice arrives in just a few days, so the days will soon start growing longer again!",
+    "wrong_response": "Good try! The answer is 'Solstice.' It comes from Latin words meaning 'sun stands still.' The winter solstice is just a few days away.",
+    "learn_more_text": "After the winter solstice, each day brings a little more daylight. People around the world have celebrated this turning point for thousands of years.",
     "learn_more_url": "https://www.britannica.com/science/solstice",
-    "learn_more_label": "Read more — Britannica"
+    "learn_more_label": "Learn about the solstice — Britannica"
   },
   "puzzle_3": {
-    "question": "Which famous river flows through the Hungarian capital of Budapest?",
+    "question": "Orcas often visit the waters near Port Angeles. Which sea animal family do orcas actually belong to?",
     "options": [
-      "Rhine",
-      "Seine",
-      "Thames",
-      "Danube"
+      "Seal family",
+      "Shark family",
+      "Dolphin family",
+      "Walrus family"
     ],
-    "correct_index": 3,
-    "correct_response": "Yes, the Danube! Beautifully done, Barbara. It's one of Europe's great rivers, and it flows right through the heart of Budapest.",
-    "wrong_response": "Nice try! It's the Danube. The Rhine, Seine, and Thames flow through other countries. The Danube is the river of Budapest.",
-    "learn_more_text": "The Danube flows through ten countries, more than any other river in the world. In Budapest it divides the old hilly Buda side from the flat Pest side.",
-    "learn_more_url": "https://www.britannica.com/place/Danube-River",
-    "learn_more_label": "Read more — Britannica"
+    "correct_index": 2,
+    "correct_response": "That's right, Barbara! Orcas are the largest members of the dolphin family. Their families stay close together for their whole lives.",
+    "wrong_response": "Nice try! Orcas are actually the largest members of the dolphin family, even though we often call them killer whales.",
+    "learn_more_text": "Orcas live in tight-knit family groups called pods, and each pod has its own special calls. The Salish Sea, just north of Port Angeles, is home to several pods.",
+    "learn_more_url": "https://www.fisheries.noaa.gov/species/killer-whale",
+    "learn_more_label": "Meet the orca — NOAA Fisheries"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-18T12:35:54.600101-07:00",
-  "date": "2026-12-18",
+  "generated_at": "2026-12-19T12:01:35.465979-07:00",
+  "date": "2026-12-19",
   "is_laundry_day": false
 }
