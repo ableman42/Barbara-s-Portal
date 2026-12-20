@@ -1,79 +1,79 @@
 {
-  "date_display": "Saturday, December 19",
+  "date_display": "Sunday, December 20",
   "quote": {
     "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
     "author": "Albert Camus"
   },
   "fun_fact": {
-    "text": "In Hungary, many families decorate their Christmas trees with szaloncukor, which are sweet candies wrapped in shiny colored foil. The name comes from the word for a fancy parlor, or 'salon.' Children often sneak a treat off the tree before Christmas Eve!",
-    "tag": "Hungarian culture"
+    "text": "The Rubik's Cube was invented in 1974 by a Hungarian, Ernő Rubik, who was a professor of architecture in Budapest. He built it as a teaching tool to explain 3D movement to his students. It has since become one of the best-selling toys of all time.",
+    "tag": "Hungarian ingenuity"
   },
   "short_read": {
-    "meta": "5 min · Hungarian culture",
-    "title": "Budapest: The Pearl of the Danube",
-    "teaser": "Discover the story of Hungary's beautiful capital, with its grand bridges, warm thermal baths, and the river that runs through its heart. A lovely way to think of home today.",
-    "url": "https://www.britannica.com/place/Budapest"
+    "meta": "5 min · Seasons",
+    "title": "The Solstice: When the Sun Pauses and Returns",
+    "teaser": "Tomorrow is the winter solstice, the shortest day of the year. Learn why the sun seems to stand still, and why people everywhere have long celebrated the slow return of the light.",
+    "url": "https://www.britannica.com/science/solstice"
   },
   "medium_read": {
     "meta": "15 min · Ocean life",
-    "title": "Orcas: The Wolves of the Sea",
-    "teaser": "Learn how these graceful black-and-white whales live in close family groups and call out to one another with their own special sounds. Some of them swim right past Barbara's own Strait of Juan de Fuca.",
-    "url": "https://www.nationalgeographic.com/animals/mammals/facts/orca"
+    "title": "Humpback Whales: The Singers of the Sea",
+    "teaser": "Humpback whales are making a comeback in the waters around the Olympic Peninsula. Discover how they sing, how they feed, and why they travel thousands of miles each year.",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/humpback-whale"
   },
   "long_read": {
-    "meta": "35 min · Nature",
-    "title": "Olympic National Park: Mountains, Rain Forest, and Wild Coast",
-    "teaser": "Wander through glacier-capped peaks, mossy rain forests, and rugged beaches, all in one park right in your own backyard. Settle in with a cup of tea and enjoy a tour of the Olympic Peninsula.",
-    "url": "https://www.nps.gov/olym/index.htm"
+    "meta": "35 min · Hungary and travel",
+    "title": "The Danube River: A Journey Through the Heart of Europe",
+    "teaser": "The beautiful Danube winds past Budapest on its way through ten countries. Settle in with a cup of tea and travel its whole length, from the Black Forest to the Black Sea.",
+    "url": "https://www.britannica.com/place/Danube-River"
   },
   "port_angeles": {
-    "icon": "🦆",
-    "title": "Ediz Hook: A Natural Sand Spit",
-    "description": "Ediz Hook is a long, curving finger of land that reaches out into the Strait of Juan de Fuca and shelters Port Angeles Harbor. In winter it is a lovely place to watch for seabirds, such as loons, grebes, and colorful harlequin ducks, with the Olympic Mountains behind you.",
-    "link_text": "Explore Port Angeles",
-    "link_url": "https://www.portangeles.org"
+    "icon": "🌊",
+    "title": "Dungeness Spit and Its Winter Visitors",
+    "description": "Just east of Port Angeles, Dungeness Spit reaches about five miles into the Strait of Juan de Fuca. It is one of the longest natural sand spits in the United States. Winter is a lovely time to watch for ducks, geese, and shorebirds, and the historic lighthouse at the end has stood since 1857.",
+    "link_text": "Visit Dungeness Refuge",
+    "link_url": "https://www.fws.gov/refuge/dungeness"
   },
   "puzzle_1": {
-    "question": "Budapest, the capital of Hungary, was created in 1873 when ___ cities (Buda, Óbuda, and Pest) joined together.",
-    "answer": 3,
+    "question": "The Danube River, which flows through Budapest, travels through ___ different countries, more than any other river in the world.",
+    "answer": 10,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, three cities joined together to become Budapest. Your Hungarian roots are showing!",
-    "close_response": "So close, Barbara! It was just a tiny bit different. The answer is 3: Buda, Óbuda, and Pest.",
-    "wrong_response": "That's a tricky one! The answer is 3. Buda, Óbuda, and Pest joined together in 1873 to become Budapest.",
-    "learn_more_text": "Buda and Óbuda sit on the hilly west bank of the Danube, while Pest spreads out across the flat east bank. Today the river and its bridges tie them all together.",
-    "learn_more_url": "https://www.britannica.com/place/Budapest",
-    "learn_more_label": "Read more about Budapest — Britannica"
+    "correct_response": "Wonderful, Barbara! Yes, it is 10. The Danube is a very well-traveled river!",
+    "close_response": "So close! It is 10 countries. You are almost there!",
+    "wrong_response": "Good try! The answer is 10 countries. The Danube is a very busy river!",
+    "learn_more_text": "The Danube flows through Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, and Ukraine before reaching the Black Sea.",
+    "learn_more_url": "https://www.britannica.com/place/Danube-River",
+    "learn_more_label": "Read more — Encyclopaedia Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'the shortest day of the year, when the sun seems to stand still'?",
+    "question": "Which word means 'a deep feeling of calm and peaceful happiness'?",
     "options": [
-      "Equinox",
-      "Eclipse",
-      "Solstice",
-      "Zenith"
+      "Commotion",
+      "Hurry",
+      "Serenity",
+      "Clatter"
     ],
     "correct_index": 2,
-    "correct_response": "Yes, Barbara! Solstice is exactly right. And the winter solstice arrives in just a few days, so the days will soon start growing longer again!",
-    "wrong_response": "Good try! The answer is 'Solstice.' It comes from Latin words meaning 'sun stands still.' The winter solstice is just a few days away.",
-    "learn_more_text": "After the winter solstice, each day brings a little more daylight. People around the world have celebrated this turning point for thousands of years.",
-    "learn_more_url": "https://www.britannica.com/science/solstice",
-    "learn_more_label": "Learn about the solstice — Britannica"
+    "correct_response": "Lovely, Barbara! Serenity is exactly right, like a quiet winter morning by the water.",
+    "wrong_response": "Nice try! The answer is 'Serenity,' a calm and peaceful feeling.",
+    "learn_more_text": "The word 'serenity' comes from the Latin 'serenus,' which means clear or fair, as in clear skies.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/serenity",
+    "learn_more_label": "Learn more — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "Orcas often visit the waters near Port Angeles. Which sea animal family do orcas actually belong to?",
+    "question": "What is the name of the traditional Hungarian Christmas tree candy, wrapped in shiny paper and hung on the tree?",
     "options": [
-      "Seal family",
-      "Shark family",
-      "Dolphin family",
-      "Walrus family"
+      "Lángos",
+      "Kürtőskalács",
+      "Dobos torta",
+      "Szaloncukor"
     ],
-    "correct_index": 2,
-    "correct_response": "That's right, Barbara! Orcas are the largest members of the dolphin family. Their families stay close together for their whole lives.",
-    "wrong_response": "Nice try! Orcas are actually the largest members of the dolphin family, even though we often call them killer whales.",
-    "learn_more_text": "Orcas live in tight-knit family groups called pods, and each pod has its own special calls. The Salish Sea, just north of Port Angeles, is home to several pods.",
-    "learn_more_url": "https://www.fisheries.noaa.gov/species/killer-whale",
-    "learn_more_label": "Meet the orca — NOAA Fisheries"
+    "correct_index": 3,
+    "correct_response": "Yes, Barbara! Szaloncukor is right. These sweets are hung on the tree and eaten before the holiday ends!",
+    "wrong_response": "Good guess! The answer is Szaloncukor, a fondant candy covered in colorful foil and hung on Hungarian Christmas trees.",
+    "learn_more_text": "Szaloncukor is a Hungarian Christmas tradition. The name comes from 'salon,' because the candy first decorated the parlors of well-to-do homes.",
+    "learn_more_url": "https://en.wikipedia.org/wiki/Szaloncukor",
+    "learn_more_label": "Learn more — Wikipedia"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-19T12:01:35.465979-07:00",
-  "date": "2026-12-19",
+  "generated_at": "2026-12-20T12:09:37.350661-07:00",
+  "date": "2026-12-20",
   "is_laundry_day": false
 }
