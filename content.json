@@ -1,79 +1,79 @@
 {
-  "date_display": "Tuesday, December 22",
+  "date_display": "Wednesday, December 23",
   "quote": {
-    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
-    "author": "Albert Camus"
+    "text": "The best of all gifts around any Christmas tree is the presence of a happy family all wrapped up in each other.",
+    "author": "Burton Hillis"
   },
   "fun_fact": {
-    "text": "In Hungary, many families hang szaloncukor on the Christmas tree. These are sweet, fondant-filled candies wrapped in shiny foil. The name comes from the word 'salon,' because the treats were first popular in fancy parlors long ago. Children love sneaking one off the tree!",
+    "text": "In Hungary, Christmas trees have traditionally been hung with szaloncukor, which are fondant candies wrapped in shiny, colorful foil. Children are allowed to nibble them from the branches as the holiday goes on. Many Hungarian families say it's \"Jézuska,\" the baby Jesus, who brings the tree on Christmas Eve.",
     "tag": "Hungarian culture"
   },
   "short_read": {
     "meta": "5 min · Olympic wildlife",
     "title": "Roosevelt Elk of Olympic National Park",
-    "teaser": "Gentle giants roam the misty valleys right in your own backyard. Learn how these majestic elk live through the rainy Olympic winters.",
+    "teaser": "Meet the gentle giants that wander the forests and valleys right in your own backyard. Learn how these elk spend their winters on the Olympic Peninsula.",
     "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
   },
   "medium_read": {
-    "meta": "15 min · Hungarian travel",
-    "title": "Budapest: The Pearl of the Danube",
-    "teaser": "Take a stroll through the history of Hungary's beautiful capital, with its grand bridges and famous thermal baths. A lovely visit to a place with a special meaning for you.",
-    "url": "https://www.britannica.com/place/Budapest"
+    "meta": "15 min · Holiday history",
+    "title": "The Christmas Tree: Where the Tradition Began",
+    "teaser": "Discover how bringing a evergreen tree indoors became a cherished winter custom across the world. It's a cozy story that goes back hundreds of years.",
+    "url": "https://www.britannica.com/topic/Christmas-tree"
   },
   "long_read": {
-    "meta": "35 min · Local history",
-    "title": "History and Culture of Olympic National Park",
-    "teaser": "Discover the people, stories, and traditions that have shaped the Olympic Peninsula over thousands of years. Settle in with a cup of tea and enjoy the story of your home region.",
-    "url": "https://www.nps.gov/olym/learn/historyculture/index.htm"
+    "meta": "35 min · Olympic rain forests",
+    "title": "Temperate Rain Forests of Olympic National Park",
+    "teaser": "Wander through mossy, misty forests that are among the most beautiful in the world. Settle in with a cup of tea and enjoy this peaceful look at the wild green heart of the Olympic Peninsula.",
+    "url": "https://www.nps.gov/olym/learn/nature/temperate-rain-forests.htm"
   },
   "port_angeles": {
     "icon": "🐙",
-    "title": "Say Hello at the Feiro Marine Life Center",
-    "description": "Right on the Port Angeles waterfront, the Feiro Marine Life Center lets visitors meet creatures from the Strait of Juan de Fuca, such as sea stars, anemones, and curious octopuses. It's a cozy, indoor winter outing. It's a good idea to check the opening hours before you go.",
+    "title": "Say Hello to the Sea Creatures at Feiro Marine Life Center",
+    "description": "Right on the Port Angeles City Pier, the Feiro Marine Life Center lets you see the sea creatures of the Strait of Juan de Fuca up close. There are touch tanks with starfish and anemones, and it's a cozy place to visit on a chilly winter day. Check their hours before you go, especially around the holidays.",
     "link_text": "Visit Feiro Marine Life Center",
-    "link_url": "https://www.feiromarinelifecenter.org"
+    "link_url": "https://www.feiromarinelifecenter.org/"
   },
   "puzzle_1": {
-    "question": "An Advent wreath traditionally holds ___ candles.",
-    "answer": 4,
+    "question": "In the song \"The Twelve Days of Christmas,\" my true love sent to me ___ drummers drumming.",
+    "answer": 12,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, four candles, one for each Sunday of Advent. 🕯️",
-    "close_response": "So close! It's four candles, one for each Sunday before Christmas.",
-    "wrong_response": "That's all right! The answer is 4. One candle is lit for each Sunday of Advent.",
-    "learn_more_text": "Advent wreaths began as a German tradition and are now found in many countries, including Hungary. Many have a fifth, white candle in the center for Christmas Day.",
-    "learn_more_url": "https://www.britannica.com/topic/Advent",
-    "learn_more_label": "Learn more — Britannica"
+    "correct_response": "Wonderful, Barbara! Twelve drummers drumming is exactly right. You know your carols well!",
+    "close_response": "So close, Barbara! It's one number away. Try again, you're almost there!",
+    "wrong_response": "That's a tricky one to remember! The answer is 12. Twelve drummers drumming comes at the very end of the song.",
+    "learn_more_text": "The Twelve Days of Christmas begin on Christmas Day and last until January 5th, the night before Epiphany. The song is hundreds of years old.",
+    "learn_more_url": "https://www.britannica.com/topic/Christmas",
+    "learn_more_label": "Learn about Christmas — Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'full of light, or glowing'?",
+    "question": "Which Hungarian word means 'thank you'?",
     "options": [
-      "Humble",
-      "Brittle",
-      "Luminous",
-      "Sullen"
+      "Szia",
+      "Viszlát",
+      "Köszönöm",
+      "Kérem"
     ],
     "correct_index": 2,
-    "correct_response": "Lovely, Barbara! 'Luminous' means full of light, like a candle in a window. ✨",
-    "wrong_response": "Good try! The answer is 'Luminous,' which means full of light or glowing.",
-    "learn_more_text": "'Luminous' comes from the Latin word 'lumen,' meaning light. It's often used to describe the moon, stars, and glowing winter evenings.",
-    "learn_more_url": "https://www.merriam-webster.com/dictionary/luminous",
-    "learn_more_label": "Learn more — Merriam-Webster"
+    "correct_response": "Köszönöm, Barbara! You got it. Your Hungarian roots are shining through today!",
+    "wrong_response": "Good try, Barbara! The answer is Köszönöm, which means 'thank you.' Szia is 'hi,' Viszlát is 'goodbye,' and Kérem is 'please.'",
+    "learn_more_text": "Hungarian is a very old and special language that isn't related to most of its European neighbors. Its closest relatives are far away, in Finnish and Estonian.",
+    "learn_more_url": "https://www.britannica.com/topic/Hungarian-language",
+    "learn_more_label": "About the Hungarian language — Britannica"
   },
   "puzzle_3": {
-    "question": "Which sea animal sometimes holds paws with its friends while sleeping so they don't drift apart?",
+    "question": "Which famous river flows through the beautiful city of Budapest?",
     "options": [
-      "Harbor seal",
-      "Orca",
-      "Sea lion",
-      "Sea otter"
+      "Rhine",
+      "Seine",
+      "Thames",
+      "Danube"
     ],
     "correct_index": 3,
-    "correct_response": "Yes, Barbara! Sea otters sometimes float together in groups called 'rafts' and hold paws while they rest. 🦦",
-    "wrong_response": "Nice try! The answer is the sea otter. They sometimes hold paws while sleeping so they stay together in the water.",
-    "learn_more_text": "Sea otters have the densest fur of any animal, with up to a million hairs per square inch. They live along the wild Pacific coast of Washington.",
-    "learn_more_url": "https://www.nationalgeographic.com/animals/mammals/facts/sea-otter",
-    "learn_more_label": "Learn more — National Geographic"
+    "correct_response": "Yes, the Danube! Budapest is often called the 'Pearl of the Danube' because the river runs right through the middle of the city.",
+    "wrong_response": "That's okay, Barbara! The answer is the Danube. It flows through Budapest, with hilly Buda on one side and flat Pest on the other.",
+    "learn_more_text": "The Danube is Europe's second-longest river and flows through or past ten countries. Many people say it's most beautiful at Budapest, especially at night when the bridges are lit.",
+    "learn_more_url": "https://www.britannica.com/place/Danube-River",
+    "learn_more_label": "Read about the Danube — Britannica"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-22T13:44:10.661472-07:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T13:30:02.716745-07:00",
+  "date": "2026-12-23",
   "is_laundry_day": false
 }
