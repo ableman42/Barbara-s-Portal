@@ -1,79 +1,79 @@
 {
-  "date_display": "Wednesday, December 23",
+  "date_display": "Thursday, December 24",
   "quote": {
-    "text": "The best of all gifts around any Christmas tree is the presence of a happy family all wrapped up in each other.",
-    "author": "Burton Hillis"
+    "text": "I will honour Christmas in my heart, and try to keep it all the year.",
+    "author": "Charles Dickens"
   },
   "fun_fact": {
-    "text": "In Hungary, Christmas trees have traditionally been hung with szaloncukor, which are fondant candies wrapped in shiny, colorful foil. Children are allowed to nibble them from the branches as the holiday goes on. Many Hungarian families say it's \"Jézuska,\" the baby Jesus, who brings the tree on Christmas Eve.",
+    "text": "In Hungary, the main Christmas celebration happens on Christmas Eve, called Szenteste. Families often decorate the tree in secret, and children are told the Jézuska (little Jesus) or angels brought it. The tree is traditionally hung with szaloncukor, wrapped fondant candies.",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Olympic wildlife",
-    "title": "Roosevelt Elk of Olympic National Park",
-    "teaser": "Meet the gentle giants that wander the forests and valleys right in your own backyard. Learn how these elk spend their winters on the Olympic Peninsula.",
-    "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
+    "meta": "5 min · Holiday traditions",
+    "title": "The History of Christmas Trees",
+    "teaser": "Have you ever wondered how evergreen trees became part of our holiday celebrations? Take a gentle stroll through the centuries to see how this cozy tradition began and spread.",
+    "url": "https://www.history.com/topics/christmas/history-of-christmas-trees"
   },
   "medium_read": {
-    "meta": "15 min · Holiday history",
-    "title": "The Christmas Tree: Where the Tradition Began",
-    "teaser": "Discover how bringing a evergreen tree indoors became a cherished winter custom across the world. It's a cozy story that goes back hundreds of years.",
-    "url": "https://www.britannica.com/topic/Christmas-tree"
+    "meta": "15 min · Ocean life",
+    "title": "Orcas: The Gentle Giants' Mighty Cousins of the Salish Sea",
+    "teaser": "Orcas are among the most family-oriented animals in the sea, traveling in close-knit pods led by wise grandmothers. Learn about the whales that sometimes visit the waters right near your home.",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/orca"
   },
   "long_read": {
-    "meta": "35 min · Olympic rain forests",
-    "title": "Temperate Rain Forests of Olympic National Park",
-    "teaser": "Wander through mossy, misty forests that are among the most beautiful in the world. Settle in with a cup of tea and enjoy this peaceful look at the wild green heart of the Olympic Peninsula.",
-    "url": "https://www.nps.gov/olym/learn/nature/temperate-rain-forests.htm"
+    "meta": "35 min · Hungarian history",
+    "title": "Budapest: The Pearl of the Danube",
+    "teaser": "Settle in with a cup of tea and explore the story of Hungary's grand capital, with its thermal baths, elegant bridges and beautiful architecture. It may bring back memories of the old country.",
+    "url": "https://www.britannica.com/place/Budapest"
   },
   "port_angeles": {
-    "icon": "🐙",
-    "title": "Say Hello to the Sea Creatures at Feiro Marine Life Center",
-    "description": "Right on the Port Angeles City Pier, the Feiro Marine Life Center lets you see the sea creatures of the Strait of Juan de Fuca up close. There are touch tanks with starfish and anemones, and it's a cozy place to visit on a chilly winter day. Check their hours before you go, especially around the holidays.",
-    "link_text": "Visit Feiro Marine Life Center",
-    "link_url": "https://www.feiromarinelifecenter.org/"
+    "icon": "🦅",
+    "title": "Winter Birds at Ediz Hook",
+    "description": "Ediz Hook is a long, natural sand spit that curls out into the Strait of Juan de Fuca and shelters Port Angeles Harbor. In winter it's a lovely place to watch for sea ducks, loons, gulls and sometimes bald eagles, with the Olympic Mountains in the background.",
+    "link_text": "Explore Port Angeles",
+    "link_url": "https://www.portangeles.org"
   },
   "puzzle_1": {
-    "question": "In the song \"The Twelve Days of Christmas,\" my true love sent to me ___ drummers drumming.",
+    "question": "In the famous Christmas song, there are ___ Days of Christmas.",
     "answer": 12,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Twelve drummers drumming is exactly right. You know your carols well!",
-    "close_response": "So close, Barbara! It's one number away. Try again, you're almost there!",
-    "wrong_response": "That's a tricky one to remember! The answer is 12. Twelve drummers drumming comes at the very end of the song.",
-    "learn_more_text": "The Twelve Days of Christmas begin on Christmas Day and last until January 5th, the night before Epiphany. The song is hundreds of years old.",
+    "correct_response": "Wonderful, Barbara! Yes, there are twelve days, from Christmas Day until January 5th. Merry Christmas!",
+    "close_response": "So close, Barbara! It's just one away. The answer is 12. Lovely try!",
+    "wrong_response": "Good try, Barbara! The answer is 12, the song counts twelve days of gifts, from partridges to drummers drumming.",
+    "learn_more_text": "The twelve days of Christmas run from December 25th until January 5th, the eve of Epiphany. The song counting the gifts is hundreds of years old.",
     "learn_more_url": "https://www.britannica.com/topic/Christmas",
-    "learn_more_label": "Learn about Christmas — Britannica"
+    "learn_more_label": "Read more about Christmas — Britannica"
   },
   "puzzle_2": {
-    "question": "Which Hungarian word means 'thank you'?",
+    "question": "Which Hungarian phrase means 'Merry Christmas'?",
     "options": [
-      "Szia",
-      "Viszlát",
-      "Köszönöm",
-      "Kérem"
+      "Jó étvágyat",
+      "Köszönöm szépen",
+      "Boldog Karácsonyt",
+      "Boldog születésnapot"
     ],
     "correct_index": 2,
-    "correct_response": "Köszönöm, Barbara! You got it. Your Hungarian roots are shining through today!",
-    "wrong_response": "Good try, Barbara! The answer is Köszönöm, which means 'thank you.' Szia is 'hi,' Viszlát is 'goodbye,' and Kérem is 'please.'",
-    "learn_more_text": "Hungarian is a very old and special language that isn't related to most of its European neighbors. Its closest relatives are far away, in Finnish and Estonian.",
+    "correct_response": "Boldog Karácsonyt, Barbara! That's exactly right. Merry Christmas to you!",
+    "wrong_response": "Nice try, Barbara! The answer is 'Boldog Karácsonyt', which means Merry Christmas. 'Jó étvágyat' means 'enjoy your meal'.",
+    "learn_more_text": "Hungarian is one of the few major European languages that isn't Indo-European. It's related to Finnish and Estonian, and its roots go back thousands of years.",
     "learn_more_url": "https://www.britannica.com/topic/Hungarian-language",
-    "learn_more_label": "About the Hungarian language — Britannica"
+    "learn_more_label": "Read about the Hungarian language — Britannica"
   },
   "puzzle_3": {
-    "question": "Which famous river flows through the beautiful city of Budapest?",
+    "question": "What is the name of the traditional Hungarian Christmas pastry rolled with walnut or poppy seed filling?",
     "options": [
-      "Rhine",
-      "Seine",
-      "Thames",
-      "Danube"
+      "Lángos",
+      "Dobos torta",
+      "Palacsinta",
+      "Bejgli"
     ],
     "correct_index": 3,
-    "correct_response": "Yes, the Danube! Budapest is often called the 'Pearl of the Danube' because the river runs right through the middle of the city.",
-    "wrong_response": "That's okay, Barbara! The answer is the Danube. It flows through Budapest, with hilly Buda on one side and flat Pest on the other.",
-    "learn_more_text": "The Danube is Europe's second-longest river and flows through or past ten countries. Many people say it's most beautiful at Budapest, especially at night when the bridges are lit.",
-    "learn_more_url": "https://www.britannica.com/place/Danube-River",
-    "learn_more_label": "Read about the Danube — Britannica"
+    "correct_response": "Yes, Barbara, it's Bejgli! This sweet rolled pastry with walnut or poppy seed filling is a Hungarian Christmas favorite. Delicious!",
+    "wrong_response": "Good guess, Barbara! The answer is Bejgli, the sweet rolled pastry with walnut or poppy seed filling that many Hungarian families bake for Christmas.",
+    "learn_more_text": "Bejgli is often baked a few days before Christmas, and cracks in the shiny crust are said to be a sign of good luck. Many families have their own treasured recipe.",
+    "learn_more_url": "https://en.wikipedia.org/wiki/Bejgli",
+    "learn_more_label": "Read more about Bejgli — Wikipedia"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-23T13:30:02.716745-07:00",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T13:30:39.922157-07:00",
+  "date": "2026-12-24",
   "is_laundry_day": false
 }
