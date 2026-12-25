@@ -1,79 +1,79 @@
 {
-  "date_display": "Thursday, December 24",
+  "date_display": "Friday, December 25",
   "quote": {
-    "text": "I will honour Christmas in my heart, and try to keep it all the year.",
-    "author": "Charles Dickens"
+    "text": "Maybe Christmas, perhaps, doesn't come from a store. Maybe Christmas... perhaps... means a little bit more!",
+    "author": "Dr. Seuss"
   },
   "fun_fact": {
-    "text": "In Hungary, the main Christmas celebration happens on Christmas Eve, called Szenteste. Families often decorate the tree in secret, and children are told the Jézuska (little Jesus) or angels brought it. The tree is traditionally hung with szaloncukor, wrapped fondant candies.",
+    "text": "In Hungary, many Christmas trees are decorated with szaloncukor, little fondant candies wrapped in shiny colored foil. The name comes from 'szalon' (parlor), because the candies once hung in the parlor on the tree. Children, and grown-ups too, sneak them off the branches all through the holidays!",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Holiday traditions",
-    "title": "The History of Christmas Trees",
-    "teaser": "Have you ever wondered how evergreen trees became part of our holiday celebrations? Take a gentle stroll through the centuries to see how this cozy tradition began and spread.",
-    "url": "https://www.history.com/topics/christmas/history-of-christmas-trees"
+    "meta": "5 min · Christmas traditions",
+    "title": "The Story of Christmas",
+    "teaser": "Discover how Christmas grew from ancient winter festivals into the holiday we celebrate today. It's a gentle look at the customs, songs, and stories that have warmed people for centuries.",
+    "url": "https://www.britannica.com/topic/Christmas"
   },
   "medium_read": {
-    "meta": "15 min · Ocean life",
-    "title": "Orcas: The Gentle Giants' Mighty Cousins of the Salish Sea",
-    "teaser": "Orcas are among the most family-oriented animals in the sea, traveling in close-knit pods led by wise grandmothers. Learn about the whales that sometimes visit the waters right near your home.",
-    "url": "https://www.nationalgeographic.com/animals/mammals/facts/orca"
+    "meta": "15 min · Olympic wildlife",
+    "title": "Nature and Wildlife of Olympic National Park",
+    "teaser": "Right in your own backyard, Olympic National Park shelters Roosevelt elk, black bears, and some of the oldest forests in the country. Take a peaceful wander through the plants and animals of the Olympic Peninsula.",
+    "url": "https://www.nps.gov/olym/learn/nature/index.htm"
   },
   "long_read": {
-    "meta": "35 min · Hungarian history",
-    "title": "Budapest: The Pearl of the Danube",
-    "teaser": "Settle in with a cup of tea and explore the story of Hungary's grand capital, with its thermal baths, elegant bridges and beautiful architecture. It may bring back memories of the old country.",
-    "url": "https://www.britannica.com/place/Budapest"
+    "meta": "35 min · Hungary",
+    "title": "Hungary: Land, People, and History",
+    "teaser": "Settle in with a cup of tea and revisit the land of your birth, from the Danube and Lake Balaton to Budapest's grand history. A lovely way to remember home on a special day.",
+    "url": "https://www.britannica.com/place/Hungary"
   },
   "port_angeles": {
-    "icon": "🦅",
+    "icon": "🦆",
     "title": "Winter Birds at Ediz Hook",
-    "description": "Ediz Hook is a long, natural sand spit that curls out into the Strait of Juan de Fuca and shelters Port Angeles Harbor. In winter it's a lovely place to watch for sea ducks, loons, gulls and sometimes bald eagles, with the Olympic Mountains in the background.",
+    "description": "Ediz Hook is a long natural sand spit that curls into the Strait of Juan de Fuca, right beside Port Angeles. In winter, it's a lovely place to watch loons, grebes, and sea ducks bobbing in the calm water. Even a quiet look from the car window can be a treat, with the Olympic Mountains as the backdrop.",
     "link_text": "Explore Port Angeles",
     "link_url": "https://www.portangeles.org"
   },
   "puzzle_1": {
-    "question": "In the famous Christmas song, there are ___ Days of Christmas.",
+    "question": "The famous Christmas carol counts ___ days of Christmas.",
     "answer": 12,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, there are twelve days, from Christmas Day until January 5th. Merry Christmas!",
-    "close_response": "So close, Barbara! It's just one away. The answer is 12. Lovely try!",
-    "wrong_response": "Good try, Barbara! The answer is 12, the song counts twelve days of gifts, from partridges to drummers drumming.",
-    "learn_more_text": "The twelve days of Christmas run from December 25th until January 5th, the eve of Epiphany. The song counting the gifts is hundreds of years old.",
+    "correct_response": "Yes, exactly right, Barbara! Twelve days, from a partridge in a pear tree all the way to twelve drummers drumming. Merry Christmas!",
+    "close_response": "So close, Barbara! It's just one number away. Hint: think of a dozen.",
+    "wrong_response": "That's okay, Barbara. The answer is 12. The song counts twelve days of Christmas, with a new gift each day.",
+    "learn_more_text": "The twelve days begin on Christmas Day and end on January 5th, just before Epiphany. The song is a cheerful old English carol that has been sung for hundreds of years.",
     "learn_more_url": "https://www.britannica.com/topic/Christmas",
-    "learn_more_label": "Read more about Christmas — Britannica"
+    "learn_more_label": "Read more — Britannica"
   },
   "puzzle_2": {
     "question": "Which Hungarian phrase means 'Merry Christmas'?",
     "options": [
-      "Jó étvágyat",
       "Köszönöm szépen",
+      "Jó éjszakát",
       "Boldog Karácsonyt",
-      "Boldog születésnapot"
+      "Viszontlátásra"
     ],
     "correct_index": 2,
-    "correct_response": "Boldog Karácsonyt, Barbara! That's exactly right. Merry Christmas to you!",
-    "wrong_response": "Nice try, Barbara! The answer is 'Boldog Karácsonyt', which means Merry Christmas. 'Jó étvágyat' means 'enjoy your meal'.",
-    "learn_more_text": "Hungarian is one of the few major European languages that isn't Indo-European. It's related to Finnish and Estonian, and its roots go back thousands of years.",
-    "learn_more_url": "https://www.britannica.com/topic/Hungarian-language",
-    "learn_more_label": "Read about the Hungarian language — Britannica"
+    "correct_response": "Boldog Karácsonyt, Ildikó! That's exactly right. Wishing you a very happy Christmas!",
+    "wrong_response": "No worries at all! The answer is 'Boldog Karácsonyt,' which means Merry Christmas. 'Köszönöm szépen' means thank you very much, and 'Jó éjszakát' means good night.",
+    "learn_more_text": "Hungarian is one of the few major European languages not related to the Germanic, Romance, or Slavic families. It belongs to the Uralic family, and its closest relatives include Finnish and Estonian.",
+    "learn_more_url": "https://en.wikipedia.org/wiki/Hungarian_language",
+    "learn_more_label": "Learn more — Wikipedia"
   },
   "puzzle_3": {
-    "question": "What is the name of the traditional Hungarian Christmas pastry rolled with walnut or poppy seed filling?",
+    "question": "In North America, wild reindeer are usually known by what name?",
     "options": [
-      "Lángos",
-      "Dobos torta",
-      "Palacsinta",
-      "Bejgli"
+      "Elk",
+      "Moose",
+      "Bison",
+      "Caribou"
     ],
     "correct_index": 3,
-    "correct_response": "Yes, Barbara, it's Bejgli! This sweet rolled pastry with walnut or poppy seed filling is a Hungarian Christmas favorite. Delicious!",
-    "wrong_response": "Good guess, Barbara! The answer is Bejgli, the sweet rolled pastry with walnut or poppy seed filling that many Hungarian families bake for Christmas.",
-    "learn_more_text": "Bejgli is often baked a few days before Christmas, and cracks in the shiny crust are said to be a sign of good luck. Many families have their own treasured recipe.",
-    "learn_more_url": "https://en.wikipedia.org/wiki/Bejgli",
-    "learn_more_label": "Read more about Bejgli — Wikipedia"
+    "correct_response": "Wonderful, Barbara! Reindeer and caribou are the same species. Santa's helpers have cousins in the wild up north!",
+    "wrong_response": "That's a good guess! The answer is caribou. Reindeer and caribou are the same species. Elk, which you may see on the Olympic Peninsula, are a different animal.",
+    "learn_more_text": "Both male and female reindeer grow antlers, which is unusual among deer. Their hooves also spread wide to help them walk on snow.",
+    "learn_more_url": "https://www.britannica.com/animal/reindeer",
+    "learn_more_label": "Learn more — Britannica"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-24T13:30:39.922157-07:00",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T13:27:37.429543-07:00",
+  "date": "2026-12-25",
   "is_laundry_day": false
 }
