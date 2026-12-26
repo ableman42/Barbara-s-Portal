@@ -1,78 +1,78 @@
 {
-  "date_display": "Friday, December 25",
+  "date_display": "Saturday, December 26",
   "quote": {
-    "text": "Maybe Christmas, perhaps, doesn't come from a store. Maybe Christmas... perhaps... means a little bit more!",
-    "author": "Dr. Seuss"
+    "text": "Hope is the thing with feathers that perches in the soul.",
+    "author": "Emily Dickinson"
   },
   "fun_fact": {
-    "text": "In Hungary, many Christmas trees are decorated with szaloncukor, little fondant candies wrapped in shiny colored foil. The name comes from 'szalon' (parlor), because the candies once hung in the parlor on the tree. Children, and grown-ups too, sneak them off the branches all through the holidays!",
+    "text": "In Hungary, December 26 is the \"second day of Christmas,\" a restful holiday for visiting family and enjoying leftovers. Many families also bake bejgli, a sweet rolled pastry filled with poppy seeds or walnuts. A cracked, marbled pattern on top is traditionally admired as a sign of a well-made bejgli.",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Christmas traditions",
-    "title": "The Story of Christmas",
-    "teaser": "Discover how Christmas grew from ancient winter festivals into the holiday we celebrate today. It's a gentle look at the customs, songs, and stories that have warmed people for centuries.",
-    "url": "https://www.britannica.com/topic/Christmas"
+    "meta": "5 min · Olympic wildlife",
+    "title": "Roosevelt Elk of Olympic National Park",
+    "teaser": "Meet the largest elk in North America, who roam the forests right in your own backyard. Learn how they spend their winters in the valleys of the Olympic Peninsula.",
+    "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
   },
   "medium_read": {
-    "meta": "15 min · Olympic wildlife",
-    "title": "Nature and Wildlife of Olympic National Park",
-    "teaser": "Right in your own backyard, Olympic National Park shelters Roosevelt elk, black bears, and some of the oldest forests in the country. Take a peaceful wander through the plants and animals of the Olympic Peninsula.",
-    "url": "https://www.nps.gov/olym/learn/nature/index.htm"
+    "meta": "15 min · Ocean life",
+    "title": "Humpback Whale Facts",
+    "teaser": "Humpbacks are famous for their long, beautiful songs and their leaping splashes. Some of them visit the waters near the Strait of Juan de Fuca.",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/humpback-whale"
   },
   "long_read": {
-    "meta": "35 min · Hungary",
-    "title": "Hungary: Land, People, and History",
-    "teaser": "Settle in with a cup of tea and revisit the land of your birth, from the Danube and Lake Balaton to Budapest's grand history. A lovely way to remember home on a special day.",
-    "url": "https://www.britannica.com/place/Hungary"
+    "meta": "35 min · Hungarian history",
+    "title": "Budapest: The Pearl of the Danube",
+    "teaser": "Wander through the story of Hungary's grand capital, from its Roman beginnings to its famous bridges and thermal baths. A cozy read for a quiet afternoon, with a cup of tea nearby.",
+    "url": "https://www.britannica.com/place/Budapest"
   },
   "port_angeles": {
-    "icon": "🦆",
-    "title": "Winter Birds at Ediz Hook",
-    "description": "Ediz Hook is a long natural sand spit that curls into the Strait of Juan de Fuca, right beside Port Angeles. In winter, it's a lovely place to watch loons, grebes, and sea ducks bobbing in the calm water. Even a quiet look from the car window can be a treat, with the Olympic Mountains as the backdrop.",
-    "link_text": "Explore Port Angeles",
-    "link_url": "https://www.portangeles.org"
+    "icon": "🐙",
+    "title": "Visit the Feiro Marine Life Center",
+    "description": "Right on the City Pier, this little marine center has touch tanks and sea creatures from the Strait of Juan de Fuca, such as sea stars, anemones, and sometimes an octopus. It's a lovely, gentle outing on a winter day. Be sure to check their hours before you go.",
+    "link_text": "Feiro Marine Life Center",
+    "link_url": "https://www.feiromarinelifecenter.org"
   },
   "puzzle_1": {
-    "question": "The famous Christmas carol counts ___ days of Christmas.",
+    "question": "The traditional Christmas season in many countries, the \"Twelve Days of Christmas,\" lasts ___ days.",
     "answer": 12,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Yes, exactly right, Barbara! Twelve days, from a partridge in a pear tree all the way to twelve drummers drumming. Merry Christmas!",
-    "close_response": "So close, Barbara! It's just one number away. Hint: think of a dozen.",
-    "wrong_response": "That's okay, Barbara. The answer is 12. The song counts twelve days of Christmas, with a new gift each day.",
-    "learn_more_text": "The twelve days begin on Christmas Day and end on January 5th, just before Epiphany. The song is a cheerful old English carol that has been sung for hundreds of years.",
-    "learn_more_url": "https://www.britannica.com/topic/Christmas",
+    "correct_response": "Yes, that's right, twelve! Wonderful job, Barbara!",
+    "close_response": "So close! It's twelve days. You were very near!",
+    "wrong_response": "No worries at all! The answer is twelve days, just like in the famous song.",
+    "learn_more_text": "The twelve days run from Christmas Day until January 5, the evening before Epiphany on January 6.",
+    "learn_more_url": "https://www.britannica.com/topic/Twelve-Days-of-Christmas",
     "learn_more_label": "Read more — Britannica"
   },
   "puzzle_2": {
-    "question": "Which Hungarian phrase means 'Merry Christmas'?",
+    "question": "Which word means 'a feeling of cozy comfort and contentment'?",
     "options": [
-      "Köszönöm szépen",
-      "Jó éjszakát",
-      "Boldog Karácsonyt",
-      "Viszontlátásra"
+      "Gazebo",
+      "Tundra",
+      "Hygge",
+      "Brisk"
     ],
     "correct_index": 2,
-    "correct_response": "Boldog Karácsonyt, Ildikó! That's exactly right. Wishing you a very happy Christmas!",
-    "wrong_response": "No worries at all! The answer is 'Boldog Karácsonyt,' which means Merry Christmas. 'Köszönöm szépen' means thank you very much, and 'Jó éjszakát' means good night.",
-    "learn_more_text": "Hungarian is one of the few major European languages not related to the Germanic, Romance, or Slavic families. It belongs to the Uralic family, and its closest relatives include Finnish and Estonian.",
-    "learn_more_url": "https://en.wikipedia.org/wiki/Hungarian_language",
-    "learn_more_label": "Learn more — Wikipedia"
+    "correct_response": "Lovely! Hygge is exactly right. It's a perfect word for a cozy winter day!",
+    "wrong_response": "That's okay! The answer is Hygge, a Danish word (pronounced HOO-gah) for cozy, comfortable moments.",
+    "learn_more_text": "Hygge comes from Denmark and Norway, where long winter nights are made warm with candles, blankets, and good company.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/hygge",
+    "learn_more_label": "Learn more — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "In North America, wild reindeer are usually known by what name?",
+    "question": "The Hungarian name for the great Danube River, which flows through Budapest, is:",
     "options": [
-      "Elk",
-      "Moose",
-      "Bison",
-      "Caribou"
+      "Tisza",
+      "Balaton",
+      "Maros",
+      "Duna"
     ],
     "correct_index": 3,
-    "correct_response": "Wonderful, Barbara! Reindeer and caribou are the same species. Santa's helpers have cousins in the wild up north!",
-    "wrong_response": "That's a good guess! The answer is caribou. Reindeer and caribou are the same species. Elk, which you may see on the Olympic Peninsula, are a different animal.",
-    "learn_more_text": "Both male and female reindeer grow antlers, which is unusual among deer. Their hooves also spread wide to help them walk on snow.",
-    "learn_more_url": "https://www.britannica.com/animal/reindeer",
+    "correct_response": "Yes, it's the Duna! The Danube flows through more countries than any other river in the world.",
+    "wrong_response": "No problem at all! The answer is Duna. The Tisza is another Hungarian river, and Balaton is a famous lake.",
+    "learn_more_text": "The Danube flows through ten countries and passes through Budapest, the capital of Hungary, on its way to the Black Sea.",
+    "learn_more_url": "https://www.britannica.com/place/Danube-River",
     "learn_more_label": "Learn more — Britannica"
   },
   "game": {
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-25T13:27:37.429543-07:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T12:20:15.568287-07:00",
+  "date": "2026-12-26",
   "is_laundry_day": false
 }
