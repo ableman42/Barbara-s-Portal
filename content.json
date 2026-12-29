@@ -1,79 +1,79 @@
 {
-  "date_display": "Monday, December 28",
+  "date_display": "Tuesday, December 29",
   "quote": {
-    "text": "In the midst of winter, I found there was, within me, an invincible summer.",
+    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
     "author": "Albert Camus"
   },
   "fun_fact": {
-    "text": "Hungarian scientist Albert Szent-Györgyi won a Nobel Prize in 1937 partly for his work on vitamin C. He found a rich source of it in Hungarian paprika, which he had been eating all his life in Szeged. So the red spice on your goulash is also a little jewel of science!",
-    "tag": "Hungarian culture"
+    "text": "The vitamin C that keeps us healthy was first isolated from Hungarian paprika! A Hungarian scientist named Albert Szent-Györgyi did this work in Szeged, and it won him the Nobel Prize in 1937. So the red spice in a good goulash helped change medicine.",
+    "tag": "Hungarian science"
   },
   "short_read": {
-    "meta": "5 min · Ocean life",
-    "title": "Humpback Whales: Gentle Singers of the Sea",
-    "teaser": "Meet the big, gentle whales that sometimes visit the waters near the Olympic Peninsula. Learn how they sing, play, and travel thousands of miles each year.",
-    "url": "https://www.nationalgeographic.com/animals/mammals/facts/humpback-whale"
+    "meta": "5 min · Sea otters",
+    "title": "Sea Otters: The Fluffy Floaters of the Pacific",
+    "teaser": "Sea otters have the thickest fur of any animal, and they sometimes hold hands while they sleep so they don't drift apart. Meet the playful neighbors who live along the Pacific coast.",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/sea-otter"
   },
   "medium_read": {
-    "meta": "15 min · Olympic National Park",
-    "title": "Visiting the Hoh Rain Forest",
-    "teaser": "Take a quiet walk among giant mossy trees, ferns, and soft green light, right in your own corner of Washington. Discover why this is one of the loveliest rain forests in the country.",
-    "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm"
+    "meta": "15 min · Hungarian history",
+    "title": "Budapest: The Pearl of the Danube",
+    "teaser": "Budapest began as two cities, hilly Buda and flat Pest, facing each other across the beautiful Danube. Take a gentle stroll through its bridges, thermal baths, and grand old buildings.",
+    "url": "https://www.britannica.com/place/Budapest"
   },
   "long_read": {
-    "meta": "35 min · Hungarian history and geography",
-    "title": "The Danube: Europe's Great River",
-    "teaser": "Follow the beautiful Danube from the Black Forest to the Black Sea, past Budapest and many old cities. Settle in with a cup of tea and enjoy the story of the river that shaped Hungary.",
-    "url": "https://www.britannica.com/place/Danube-River"
+    "meta": "35 min · Olympic Peninsula nature",
+    "title": "Exploring the Wonders of Olympic National Park",
+    "teaser": "Glaciers, mossy rain forests, and wild Pacific beaches all sit within one park, right in your own backyard. Settle in with a cup of tea and wander through the nature of the Olympic Peninsula.",
+    "url": "https://www.nps.gov/olym/learn/nature/index.htm"
   },
   "port_angeles": {
-    "icon": "🐙",
+    "icon": "🦀",
     "title": "Visit the Feiro Marine Life Center",
-    "description": "Right on the Port Angeles City Pier, this friendly little marine center lets visitors meet sea stars, anemones, and other creatures from the Strait of Juan de Fuca. It is a lovely place to learn about the sea life just outside your door. Hours can change in winter, so it's a good idea to check before going.",
-    "link_text": "Visit Feiro Marine Life Center",
+    "description": "Right on the City Pier, this little marine center lets you meet sea stars, crabs, and other creatures from the Strait of Juan de Fuca. It's a cozy way to enjoy the local sea life on a cool winter day. Check the hours before you go.",
+    "link_text": "Feiro Marine Life Center",
     "link_url": "https://www.feiromarinelifecenter.org"
   },
   "puzzle_1": {
-    "question": "The Hungarian flag has ___ horizontal stripes of red, white, and green.",
+    "question": "The Hungarian flag has ___ colors: red, white, and green.",
     "answer": 3,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, three stripes: red, white, and green. Szép munka! (Beautiful work!)",
-    "close_response": "So close! Take another look at the colors: red, white, and green. How many stripes is that?",
-    "wrong_response": "That's okay! The answer is 3. The Hungarian flag has three stripes: red on top, white in the middle, and green on the bottom.",
-    "learn_more_text": "The red, white, and green colors have been used in Hungarian symbols for hundreds of years. The horizontal tricolor became the national flag in the 19th century.",
+    "correct_response": "Wonderful, Barbara! Yes, three colors: red, white, and green. Szép munka!",
+    "close_response": "So close! Count the colors once more: red, white, and green makes three.",
+    "wrong_response": "That's okay! The answer is 3: red, white, and green, in three horizontal stripes.",
+    "learn_more_text": "The red, white, and green stripes of Hungary's flag are said to stand for strength, faithfulness, and hope.",
     "learn_more_url": "https://www.britannica.com/topic/flag-of-Hungary",
-    "learn_more_label": "Learn more — Encyclopaedia Britannica"
+    "learn_more_label": "Learn about the flag — Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'a feeling of cozy comfort and warmth'?",
+    "question": "Which word means 'to enjoy something slowly and fully'?",
     "options": [
-      "Fjord",
-      "Saga",
-      "Hygge",
-      "Tundra"
+      "Dodge",
+      "Hurry",
+      "Savor",
+      "Forget"
     ],
     "correct_index": 2,
-    "correct_response": "Lovely! Hygge is a Danish word for a cozy, comforting feeling, like a warm blanket and a hot drink on a winter day.",
-    "wrong_response": "Good try! The word is 'hygge' (say it HOO-guh). It's a Danish word for cozy comfort and contentment.",
-    "learn_more_text": "Hygge comes from Denmark and Norway, where long winter nights make people treasure candles, blankets, and good company. It's a perfect word for a winter day like today.",
-    "learn_more_url": "https://www.merriam-webster.com/dictionary/hygge",
-    "learn_more_label": "Learn more — Merriam-Webster"
+    "correct_response": "Lovely! 'Savor' is just right, like enjoying a warm cup of tea on a winter afternoon.",
+    "wrong_response": "Good try! The word is 'savor', which means to enjoy something slowly and fully.",
+    "learn_more_text": "'Savor' comes from an old word for taste and flavor. We can savor food, but also a quiet moment or a pretty view.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/savor",
+    "learn_more_label": "Learn about the word — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "In Hungary, which food is traditionally eaten on New Year's Day for good luck?",
+    "question": "Which sea animal is actually the largest member of the dolphin family?",
     "options": [
-      "Rye bread",
-      "Cherry pie",
-      "Boiled eggs",
-      "Lentils"
+      "Orca",
+      "Harbor seal",
+      "Gray whale",
+      "Sea otter"
     ],
-    "correct_index": 3,
-    "correct_response": "Yes, lentils! Their little round shapes look like tiny coins, so they're eaten in hopes of a prosperous year. Boldog Új Évet in advance!",
-    "wrong_response": "Nice try! The answer is lentils. In Hungary, lentil dishes are eaten at New Year because the small round lentils look like coins and are believed to bring good fortune.",
-    "learn_more_text": "Hungarian New Year tables often include lentils and pork, both thought to bring luck. Some families also avoid poultry so that good luck won't 'fly away.'",
-    "learn_more_url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
-    "learn_more_label": "Learn more — Wikipedia"
+    "correct_index": 0,
+    "correct_response": "That's right! Orcas, also called killer whales, are the largest dolphins, and they swim in the waters near Port Angeles.",
+    "wrong_response": "Nice guess! The answer is the orca. Though it's called a whale, it is really the biggest kind of dolphin.",
+    "learn_more_text": "Orcas live in close family groups called pods, and each pod has its own special calls. Some pods visit the Salish Sea and the Strait of Juan de Fuca.",
+    "learn_more_url": "https://www.fisheries.noaa.gov/species/killer-whale",
+    "learn_more_label": "Learn about orcas — NOAA Fisheries"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-28T17:07:29.093748-07:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T14:46:17.447341-07:00",
+  "date": "2026-12-29",
   "is_laundry_day": false
 }
