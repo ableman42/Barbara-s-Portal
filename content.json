@@ -1,79 +1,79 @@
 {
-  "date_display": "Sunday, December 27",
+  "date_display": "Monday, December 28",
   "quote": {
-    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
+    "text": "In the midst of winter, I found there was, within me, an invincible summer.",
     "author": "Albert Camus"
   },
   "fun_fact": {
-    "text": "Hungarian paprika helped win a Nobel Prize! In the 1930s, Hungarian scientist Albert Szent-Györgyi found a rich source of vitamin C in paprika peppers in the city of Szeged. His work earned him the Nobel Prize in 1937.",
+    "text": "Hungarian scientist Albert Szent-Györgyi won a Nobel Prize in 1937 partly for his work on vitamin C. He found a rich source of it in Hungarian paprika, which he had been eating all his life in Szeged. So the red spice on your goulash is also a little jewel of science!",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Birds",
-    "title": "The Christmas Bird Count: A Holiday Tradition",
-    "teaser": "Every winter, thousands of bird lovers head outdoors to count the birds in their neighborhoods. Discover how this cheerful tradition began, and how it is happening right now.",
-    "url": "https://www.audubon.org/conservation/science/christmas-bird-count"
+    "meta": "5 min · Ocean life",
+    "title": "Humpback Whales: Gentle Singers of the Sea",
+    "teaser": "Meet the big, gentle whales that sometimes visit the waters near the Olympic Peninsula. Learn how they sing, play, and travel thousands of miles each year.",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/humpback-whale"
   },
   "medium_read": {
-    "meta": "15 min · Ocean life",
-    "title": "Meet the Killer Whales (Orcas) of the Pacific Northwest",
-    "teaser": "The waters near Port Angeles are home to some of the most famous orcas in the world. Learn about their close families, their songs, and how they live together.",
-    "url": "https://www.fisheries.noaa.gov/species/killer-whale"
+    "meta": "15 min · Olympic National Park",
+    "title": "Visiting the Hoh Rain Forest",
+    "teaser": "Take a quiet walk among giant mossy trees, ferns, and soft green light, right in your own corner of Washington. Discover why this is one of the loveliest rain forests in the country.",
+    "url": "https://www.nps.gov/olym/planyourvisit/visiting-the-hoh.htm"
   },
   "long_read": {
-    "meta": "35 min · Travel and history",
+    "meta": "35 min · Hungarian history and geography",
     "title": "The Danube: Europe's Great River",
-    "teaser": "The Danube flows past Budapest, the heart of Hungary, on its long journey to the Black Sea. Settle in with a cup of tea and explore the history, cities, and landscapes along its banks.",
+    "teaser": "Follow the beautiful Danube from the Black Forest to the Black Sea, past Budapest and many old cities. Settle in with a cup of tea and enjoy the story of the river that shaped Hungary.",
     "url": "https://www.britannica.com/place/Danube-River"
   },
   "port_angeles": {
     "icon": "🐙",
     "title": "Visit the Feiro Marine Life Center",
-    "description": "Right on the Port Angeles waterfront, this small, friendly marine center lets you meet creatures from the Strait of Juan de Fuca, such as sea stars, anemones, and even an octopus. It's a lovely, cozy outing for a winter day. Winter hours can be limited, so it's a good idea to check before going.",
-    "link_text": "Feiro Marine Life Center",
+    "description": "Right on the Port Angeles City Pier, this friendly little marine center lets visitors meet sea stars, anemones, and other creatures from the Strait of Juan de Fuca. It is a lovely place to learn about the sea life just outside your door. Hours can change in winter, so it's a good idea to check before going.",
+    "link_text": "Visit Feiro Marine Life Center",
     "link_url": "https://www.feiromarinelifecenter.org"
   },
   "puzzle_1": {
-    "question": "The beautiful Danube River, which flows through Budapest, passes through ___ countries.",
-    "answer": 10,
+    "question": "The Hungarian flag has ___ horizontal stripes of red, white, and green.",
+    "answer": 3,
     "answer_is_number": true,
-    "close_range": 2,
-    "correct_response": "Wonderful! Yes, the Danube flows through 10 countries. You know your rivers!",
-    "close_response": "So close! The Danube flows through 10 countries, and you were right around there. Well done!",
-    "wrong_response": "That's a tricky one! The answer is 10. The Danube flows through more countries than any other river in the world.",
-    "learn_more_text": "The Danube begins in Germany's Black Forest and travels about 1,770 miles to the Black Sea. Along the way it passes through four capital cities, including Budapest.",
-    "learn_more_url": "https://www.britannica.com/place/Danube-River",
-    "learn_more_label": "Read more — Britannica"
+    "close_range": 1,
+    "correct_response": "Wonderful, Barbara! Yes, three stripes: red, white, and green. Szép munka! (Beautiful work!)",
+    "close_response": "So close! Take another look at the colors: red, white, and green. How many stripes is that?",
+    "wrong_response": "That's okay! The answer is 3. The Hungarian flag has three stripes: red on top, white in the middle, and green on the bottom.",
+    "learn_more_text": "The red, white, and green colors have been used in Hungarian symbols for hundreds of years. The horizontal tricolor became the national flag in the 19th century.",
+    "learn_more_url": "https://www.britannica.com/topic/flag-of-Hungary",
+    "learn_more_label": "Learn more — Encyclopaedia Britannica"
   },
   "puzzle_2": {
-    "question": "Which Hungarian word means 'thank you'?",
+    "question": "Which word means 'a feeling of cozy comfort and warmth'?",
     "options": [
-      "Szia",
-      "Kérem",
-      "Köszönöm",
-      "Viszlát"
+      "Fjord",
+      "Saga",
+      "Hygge",
+      "Tundra"
     ],
     "correct_index": 2,
-    "correct_response": "Igen! Köszönöm means 'thank you.' You said it like a true Hungarian, Ildikó!",
-    "wrong_response": "Good try! The answer is Köszönöm, which means 'thank you.' Szia is 'hello,' Kérem is 'please,' and Viszlát is 'goodbye.'",
-    "learn_more_text": "Hungarian is one of the few major European languages not related to Latin, Germanic, or Slavic languages. It is a cousin of Finnish and Estonian.",
-    "learn_more_url": "https://www.britannica.com/topic/Hungarian-language",
-    "learn_more_label": "Read more — Britannica"
+    "correct_response": "Lovely! Hygge is a Danish word for a cozy, comforting feeling, like a warm blanket and a hot drink on a winter day.",
+    "wrong_response": "Good try! The word is 'hygge' (say it HOO-guh). It's a Danish word for cozy comfort and contentment.",
+    "learn_more_text": "Hygge comes from Denmark and Norway, where long winter nights make people treasure candles, blankets, and good company. It's a perfect word for a winter day like today.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/hygge",
+    "learn_more_label": "Learn more — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "Which of these is the largest member of the dolphin family, and lives in the waters near Port Angeles?",
+    "question": "In Hungary, which food is traditionally eaten on New Year's Day for good luck?",
     "options": [
-      "Orca",
-      "Beluga",
-      "Pilot whale",
-      "Bottlenose dolphin"
+      "Rye bread",
+      "Cherry pie",
+      "Boiled eggs",
+      "Lentils"
     ],
-    "correct_index": 0,
-    "correct_response": "That's right! The orca is actually a dolphin, and the biggest of them all. Orcas can grow up to 30 feet long!",
-    "wrong_response": "Nice try! The answer is the orca. Even though people call it a 'killer whale,' it is the largest member of the dolphin family.",
-    "learn_more_text": "Orcas live in close family groups called pods and are led by older females. Some pods visit the Strait of Juan de Fuca and Puget Sound.",
-    "learn_more_url": "https://www.fisheries.noaa.gov/species/killer-whale",
-    "learn_more_label": "Read more — NOAA Fisheries"
+    "correct_index": 3,
+    "correct_response": "Yes, lentils! Their little round shapes look like tiny coins, so they're eaten in hopes of a prosperous year. Boldog Új Évet in advance!",
+    "wrong_response": "Nice try! The answer is lentils. In Hungary, lentil dishes are eaten at New Year because the small round lentils look like coins and are believed to bring good fortune.",
+    "learn_more_text": "Hungarian New Year tables often include lentils and pork, both thought to bring luck. Some families also avoid poultry so that good luck won't 'fly away.'",
+    "learn_more_url": "https://en.wikipedia.org/wiki/Hungarian_cuisine",
+    "learn_more_label": "Learn more — Wikipedia"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-27T12:30:28.626881-07:00",
-  "date": "2026-12-27",
-  "is_laundry_day": true
+  "generated_at": "2026-12-28T17:07:29.093748-07:00",
+  "date": "2026-12-28",
+  "is_laundry_day": false
 }
