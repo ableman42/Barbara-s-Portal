@@ -1,79 +1,79 @@
 {
-  "date_display": "Tuesday, December 29",
+  "date_display": "Wednesday, December 30",
   "quote": {
-    "text": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
-    "author": "Albert Camus"
+    "text": "Nature does not hurry, yet everything is accomplished.",
+    "author": "Lao Tzu"
   },
   "fun_fact": {
-    "text": "The vitamin C that keeps us healthy was first isolated from Hungarian paprika! A Hungarian scientist named Albert Szent-Györgyi did this work in Szeged, and it won him the Nobel Prize in 1937. So the red spice in a good goulash helped change medicine.",
-    "tag": "Hungarian science"
+    "text": "In Hungary, many families eat lentils on New Year's Eve because the little round seeds look like coins and are said to bring prosperity. Pork is a lucky dish too, since a pig roots forward, while poultry is avoided so that good luck doesn't fly away!",
+    "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Sea otters",
-    "title": "Sea Otters: The Fluffy Floaters of the Pacific",
-    "teaser": "Sea otters have the thickest fur of any animal, and they sometimes hold hands while they sleep so they don't drift apart. Meet the playful neighbors who live along the Pacific coast.",
-    "url": "https://www.nationalgeographic.com/animals/mammals/facts/sea-otter"
+    "meta": "5 min · Olympic wildlife",
+    "title": "Roosevelt Elk of Olympic National Park",
+    "teaser": "Meet the gentle giants that wander the forests and valleys just up the road from Port Angeles. Learn how these majestic animals live through the quiet, rainy winter months.",
+    "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
   },
   "medium_read": {
-    "meta": "15 min · Hungarian history",
-    "title": "Budapest: The Pearl of the Danube",
-    "teaser": "Budapest began as two cities, hilly Buda and flat Pest, facing each other across the beautiful Danube. Take a gentle stroll through its bridges, thermal baths, and grand old buildings.",
-    "url": "https://www.britannica.com/place/Budapest"
+    "meta": "15 min · Ocean life",
+    "title": "The Sea Otter: Fluffy Friend of the Pacific Coast",
+    "teaser": "Sea otters have the thickest fur of any animal on Earth, and they float in the kelp holding paws while they rest. Discover how these playful swimmers live along the Pacific coast.",
+    "url": "https://www.britannica.com/animal/sea-otter"
   },
   "long_read": {
-    "meta": "35 min · Olympic Peninsula nature",
-    "title": "Exploring the Wonders of Olympic National Park",
-    "teaser": "Glaciers, mossy rain forests, and wild Pacific beaches all sit within one park, right in your own backyard. Settle in with a cup of tea and wander through the nature of the Olympic Peninsula.",
-    "url": "https://www.nps.gov/olym/learn/nature/index.htm"
+    "meta": "35 min · Local history",
+    "title": "History and Culture of the Olympic Peninsula",
+    "teaser": "Wander through the stories of the people who have lived on the Olympic Peninsula for thousands of years. A lovely cup-of-tea read about the land Barbara calls home.",
+    "url": "https://www.nps.gov/olym/learn/historyculture/index.htm"
   },
   "port_angeles": {
-    "icon": "🦀",
-    "title": "Visit the Feiro Marine Life Center",
-    "description": "Right on the City Pier, this little marine center lets you meet sea stars, crabs, and other creatures from the Strait of Juan de Fuca. It's a cozy way to enjoy the local sea life on a cool winter day. Check the hours before you go.",
-    "link_text": "Feiro Marine Life Center",
-    "link_url": "https://www.feiromarinelifecenter.org"
+    "icon": "🦅",
+    "title": "A Winter Stroll Along Ediz Hook",
+    "description": "Ediz Hook is a long, curving sand spit that reaches out into the Strait of Juan de Fuca and shelters Port Angeles Harbor. In winter it's a wonderful place to watch for sea birds, bald eagles, and maybe even a seal bobbing in the waves. Bundle up warm and enjoy the view of the mountains across the water!",
+    "link_text": "Explore Port Angeles",
+    "link_url": "https://www.portangeles.org"
   },
   "puzzle_1": {
-    "question": "The Hungarian flag has ___ colors: red, white, and green.",
+    "question": "The beautiful city of Budapest was created by joining Buda, Óbuda, and Pest, which makes ___ towns in one!",
     "answer": 3,
     "answer_is_number": true,
     "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, three colors: red, white, and green. Szép munka!",
-    "close_response": "So close! Count the colors once more: red, white, and green makes three.",
-    "wrong_response": "That's okay! The answer is 3: red, white, and green, in three horizontal stripes.",
-    "learn_more_text": "The red, white, and green stripes of Hungary's flag are said to stand for strength, faithfulness, and hope.",
-    "learn_more_url": "https://www.britannica.com/topic/flag-of-Hungary",
-    "learn_more_label": "Learn about the flag — Britannica"
+    "correct_response": "Wonderful, Barbara! Yes, three towns joined together to become Budapest. Szép munka! (Nice work!)",
+    "close_response": "So close! It was just one number away. The answer is 3: Buda, Óbuda, and Pest.",
+    "wrong_response": "That's okay, this one is a little tricky! The answer is 3: Buda, Óbuda, and Pest joined together to form Budapest.",
+    "learn_more_text": "The three towns were officially united in 1873, and the city has been Hungary's beloved capital ever since. The Danube River runs right through the middle of it.",
+    "learn_more_url": "https://www.britannica.com/place/Budapest",
+    "learn_more_label": "Read more about Budapest — Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'to enjoy something slowly and fully'?",
+    "question": "Which word means 'a happy feeling of calm and peace'?",
     "options": [
-      "Dodge",
       "Hurry",
-      "Savor",
-      "Forget"
+      "Gloom",
+      "Serenity",
+      "Clatter"
     ],
     "correct_index": 2,
-    "correct_response": "Lovely! 'Savor' is just right, like enjoying a warm cup of tea on a winter afternoon.",
-    "wrong_response": "Good try! The word is 'savor', which means to enjoy something slowly and fully.",
-    "learn_more_text": "'Savor' comes from an old word for taste and flavor. We can savor food, but also a quiet moment or a pretty view.",
-    "learn_more_url": "https://www.merriam-webster.com/dictionary/savor",
-    "learn_more_label": "Learn about the word — Merriam-Webster"
+    "correct_response": "Lovely, Barbara! Serenity is exactly right, like a quiet morning by the water.",
+    "wrong_response": "Good try! The answer is 'Serenity', a calm and peaceful feeling, like watching the Strait on a still morning.",
+    "learn_more_text": "The word 'serenity' comes from the Latin word 'serenus', which meant clear and cloudless, like a calm blue sky.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/serenity",
+    "learn_more_label": "Learn more about the word — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "Which sea animal is actually the largest member of the dolphin family?",
+    "question": "Which famous river flows through the Hungarian capital of Budapest?",
     "options": [
-      "Orca",
-      "Harbor seal",
-      "Gray whale",
-      "Sea otter"
+      "Danube",
+      "Rhine",
+      "Seine",
+      "Thames"
     ],
     "correct_index": 0,
-    "correct_response": "That's right! Orcas, also called killer whales, are the largest dolphins, and they swim in the waters near Port Angeles.",
-    "wrong_response": "Nice guess! The answer is the orca. Though it's called a whale, it is really the biggest kind of dolphin.",
-    "learn_more_text": "Orcas live in close family groups called pods, and each pod has its own special calls. Some pods visit the Salish Sea and the Strait of Juan de Fuca.",
-    "learn_more_url": "https://www.fisheries.noaa.gov/species/killer-whale",
-    "learn_more_label": "Learn about orcas — NOAA Fisheries"
+    "correct_response": "Yes, Barbara! The Danube it is. It's one of Europe's great rivers and flows through Budapest on its way to the Black Sea.",
+    "wrong_response": "Nice guess! The answer is the Danube (Duna in Hungarian). It splits Budapest into hilly Buda on one side and flat Pest on the other.",
+    "learn_more_text": "The Danube flows through ten countries, more than any other river in the world. Hungarians call it the Duna.",
+    "learn_more_url": "https://www.britannica.com/place/Danube-River",
+    "learn_more_label": "Read more about the Danube — Britannica"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-29T14:46:17.447341-07:00",
-  "date": "2026-12-29",
+  "generated_at": "2026-12-30T16:48:36.429940-07:00",
+  "date": "2026-12-30",
   "is_laundry_day": false
 }
