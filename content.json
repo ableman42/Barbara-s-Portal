@@ -1,79 +1,79 @@
 {
-  "date_display": "Wednesday, December 30",
+  "date_display": "Thursday, December 31",
   "quote": {
-    "text": "Nature does not hurry, yet everything is accomplished.",
-    "author": "Lao Tzu"
+    "text": "Write it on your heart that every day is the best day in the year.",
+    "author": "Ralph Waldo Emerson"
   },
   "fun_fact": {
-    "text": "In Hungary, many families eat lentils on New Year's Eve because the little round seeds look like coins and are said to bring prosperity. Pork is a lucky dish too, since a pig roots forward, while poultry is avoided so that good luck doesn't fly away!",
+    "text": "In Hungary, New Year's Eve is called Szilveszter, named after Saint Sylvester, whose feast day falls on December 31. Hungarians traditionally eat lentils for good fortune and pork for luck. Some families avoid chicken, because the luck might 'fly away'!",
     "tag": "Hungarian culture"
   },
   "short_read": {
-    "meta": "5 min · Olympic wildlife",
-    "title": "Roosevelt Elk of Olympic National Park",
-    "teaser": "Meet the gentle giants that wander the forests and valleys just up the road from Port Angeles. Learn how these majestic animals live through the quiet, rainy winter months.",
-    "url": "https://www.nps.gov/olym/learn/nature/roosevelt-elk.htm"
+    "meta": "5 min · New Year traditions",
+    "title": "How the World Celebrates the New Year",
+    "teaser": "People have welcomed a new year for thousands of years, in many different and charming ways. Find out how the tradition began and why it is a time for fresh hopes.",
+    "url": "https://www.britannica.com/topic/New-Years-Day"
   },
   "medium_read": {
-    "meta": "15 min · Ocean life",
-    "title": "The Sea Otter: Fluffy Friend of the Pacific Coast",
-    "teaser": "Sea otters have the thickest fur of any animal on Earth, and they float in the kelp holding paws while they rest. Discover how these playful swimmers live along the Pacific coast.",
-    "url": "https://www.britannica.com/animal/sea-otter"
+    "meta": "15 min · Olympic Peninsula nature",
+    "title": "Nature and Wildlife of Olympic National Park",
+    "teaser": "Right in your own backyard, the Olympic Peninsula holds ancient forests, wild coastline and mountains with their own special animals. Take a gentle stroll through the plants and creatures that call it home.",
+    "url": "https://www.nps.gov/olym/learn/nature/index.htm"
   },
   "long_read": {
-    "meta": "35 min · Local history",
-    "title": "History and Culture of the Olympic Peninsula",
-    "teaser": "Wander through the stories of the people who have lived on the Olympic Peninsula for thousands of years. A lovely cup-of-tea read about the land Barbara calls home.",
-    "url": "https://www.nps.gov/olym/learn/historyculture/index.htm"
+    "meta": "35 min · Hungary and its great river",
+    "title": "The Danube River: Europe's Great Waterway",
+    "teaser": "The Danube flows right through Budapest, past castles, vineyards and old towns. Settle in with a cup of tea and enjoy the story of the river that has shaped Hungary for centuries.",
+    "url": "https://www.britannica.com/place/Danube-River"
   },
   "port_angeles": {
-    "icon": "🦅",
-    "title": "A Winter Stroll Along Ediz Hook",
-    "description": "Ediz Hook is a long, curving sand spit that reaches out into the Strait of Juan de Fuca and shelters Port Angeles Harbor. In winter it's a wonderful place to watch for sea birds, bald eagles, and maybe even a seal bobbing in the waves. Bundle up warm and enjoy the view of the mountains across the water!",
-    "link_text": "Explore Port Angeles",
-    "link_url": "https://www.portangeles.org"
+    "icon": "🦀",
+    "title": "Meet the Sea Creatures at Feiro Marine Life Center",
+    "description": "Down at the City Pier, the Feiro Marine Life Center lets visitors get close to starfish, anemones, crabs and other creatures from the Strait of Juan de Fuca. It's a lovely, cozy outing for a winter day. Hours can change with the season, so it's best to check before you go.",
+    "link_text": "Visit Feiro Marine Life Center",
+    "link_url": "https://www.feirolifecenter.org"
   },
   "puzzle_1": {
-    "question": "The beautiful city of Budapest was created by joining Buda, Óbuda, and Pest, which makes ___ towns in one!",
-    "answer": 3,
+    "question": "Most years have ___ days, and today is the very last one of 2026!",
+    "answer": 365,
     "answer_is_number": true,
-    "close_range": 1,
-    "correct_response": "Wonderful, Barbara! Yes, three towns joined together to become Budapest. Szép munka! (Nice work!)",
-    "close_response": "So close! It was just one number away. The answer is 3: Buda, Óbuda, and Pest.",
-    "wrong_response": "That's okay, this one is a little tricky! The answer is 3: Buda, Óbuda, and Pest joined together to form Budapest.",
-    "learn_more_text": "The three towns were officially united in 1873, and the city has been Hungary's beloved capital ever since. The Danube River runs right through the middle of it.",
-    "learn_more_url": "https://www.britannica.com/place/Budapest",
-    "learn_more_label": "Read more about Budapest — Britannica"
+    "close_range": 5,
+    "correct_response": "Wonderful, Barbara! 365 is exactly right. Today is day 365, the very last day of the year!",
+    "close_response": "So close, Barbara! The answer is 365 days in most years. You were right there!",
+    "wrong_response": "That's a tricky one! The answer is 365. Most years have 365 days, and every fourth year gets an extra day.",
+    "learn_more_text": "Every four years we add a leap day, February 29th, because the Earth takes about 365 and a quarter days to circle the Sun.",
+    "learn_more_url": "https://www.britannica.com/science/leap-year",
+    "learn_more_label": "Learn more — Encyclopaedia Britannica"
   },
   "puzzle_2": {
-    "question": "Which word means 'a happy feeling of calm and peace'?",
+    "question": "Which word means 'a warm, wistful feeling when remembering happy times from the past'?",
     "options": [
-      "Hurry",
-      "Gloom",
-      "Serenity",
-      "Clatter"
+      "Hesitation",
+      "Curiosity",
+      "Nostalgia",
+      "Fatigue"
     ],
     "correct_index": 2,
-    "correct_response": "Lovely, Barbara! Serenity is exactly right, like a quiet morning by the water.",
-    "wrong_response": "Good try! The answer is 'Serenity', a calm and peaceful feeling, like watching the Strait on a still morning.",
-    "learn_more_text": "The word 'serenity' comes from the Latin word 'serenus', which meant clear and cloudless, like a calm blue sky.",
-    "learn_more_url": "https://www.merriam-webster.com/dictionary/serenity",
-    "learn_more_label": "Learn more about the word — Merriam-Webster"
+    "correct_response": "Beautifully done, Barbara! Nostalgia is exactly right, and it's a lovely feeling to have on New Year's Eve.",
+    "wrong_response": "Good try! The word is 'nostalgia', that sweet feeling when we fondly remember the past.",
+    "learn_more_text": "Nostalgia comes from Greek words meaning 'homecoming' and 'ache'. A Swiss student first used it in 1688 to describe the longing for home.",
+    "learn_more_url": "https://www.merriam-webster.com/dictionary/nostalgia",
+    "learn_more_label": "Learn more — Merriam-Webster"
   },
   "puzzle_3": {
-    "question": "Which famous river flows through the Hungarian capital of Budapest?",
+    "question": "Which song is traditionally sung at midnight on New Year's Eve in many countries?",
     "options": [
-      "Danube",
-      "Rhine",
-      "Seine",
-      "Thames"
+      "Danny Boy",
+      "Edelweiss",
+      "Greensleeves",
+      "Auld Lang Syne"
     ],
-    "correct_index": 0,
-    "correct_response": "Yes, Barbara! The Danube it is. It's one of Europe's great rivers and flows through Budapest on its way to the Black Sea.",
-    "wrong_response": "Nice guess! The answer is the Danube (Duna in Hungarian). It splits Budapest into hilly Buda on one side and flat Pest on the other.",
-    "learn_more_text": "The Danube flows through ten countries, more than any other river in the world. Hungarians call it the Duna.",
-    "learn_more_url": "https://www.britannica.com/place/Danube-River",
-    "learn_more_label": "Read more about the Danube — Britannica"
+    "correct_index": 3,
+    "correct_response": "That's right, Barbara! 'Auld Lang Syne' is sung around the world at midnight. The words come from an old Scottish poem, and the title means 'times long past'.",
+    "wrong_response": "Nice guess! The answer is 'Auld Lang Syne'. It's a Scottish song about remembering old friends, and people sing it at midnight on New Year's Eve.",
+    "learn_more_text": "Poet Robert Burns wrote down the words in the 1790s, based on an older Scottish folk song. People sing it to toast old friendships and new beginnings.",
+    "learn_more_url": "https://www.britannica.com/topic/Auld-Lang-Syne",
+    "learn_more_label": "Learn more — Encyclopaedia Britannica"
   },
   "game": {
     "icon": "🫧",
@@ -81,7 +81,7 @@
     "description": "A relaxing bubble puzzle game — aim and pop matching colored bubbles. Easy to pick up, fun to play!",
     "url": "https://www.bubbleshooter.net"
   },
-  "generated_at": "2026-12-30T16:48:36.429940-07:00",
-  "date": "2026-12-30",
+  "generated_at": "2026-12-31T14:15:28.979715-07:00",
+  "date": "2026-12-31",
   "is_laundry_day": false
 }
